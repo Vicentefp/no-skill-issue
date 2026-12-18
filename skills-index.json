@@ -424,6 +424,35 @@
       "fuentes": [
         "Video del equipo de ventas de 100 millones (caps. 20, 21 y 23), capturado el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-016",
+      "nombre": "supervisor-de-agentes-de-ventas",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/supervisor-de-agentes-de-ventas/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/supervisor-de-agentes-de-ventas/SKILL.md",
+      "objetivo": "Supervisar a un equipo de agentes de ventas de IA: auditar conversaciones, medir con métricas pareadas, hallar la causa raíz y mejorar el playbook con cambios controlados, pruebas y reversión.",
+      "capacidades": [
+        "Muestreo y tarjeta de puntuación por etapa con evidencia",
+        "Métricas pareadas y diagnóstico: oferta, no listo o venta",
+        "Un foco por semana con KPI y conducta",
+        "Cambios controlados con prueba simulada, despliegue parcial y reversión",
+        "Registro de lecciones e informes semanales y mensuales",
+        "Vigilancia de seguridad: falsedades, bajas, presión y aviso de IA",
+        "Límites autorizados y escalamiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Conversaciones registradas y métricas por etapa",
+        "Playbooks con versión y límites autorizados"
+      ],
+      "salidas": [
+        "Informe de auditoría, un foco, cambio controlado y registro de lecciones"
+      ],
+      "fuentes": [
+        "Video del equipo de ventas de 100 millones (caps. 11-13 y 19-25), video de 12 reglas y charla de marca y contenido, capturados el 2026-12-18"
+      ]
     }
   ]
 }
