@@ -5,7 +5,7 @@ description: "Monta un sistema semanal de marketing con agentes de IA que aprend
 
 # Marketing engineer: Growth OS con agentes
 
-Método de un episodio sobre el rol «marketing engineer» (ver `references/fuentes.md`). Convierte señales del mercado (llamadas, tickets, bajas, datos de uso) en pipeline con agentes de IA, datos, código y criterio, y lo guarda en un repositorio o carpeta que acumula aprendizaje. Complementa a `crecimiento-negocio-ticket-alto` (oferta, embudos, llamadas): úsala cuando el trabajo sea construir el **sistema que aprende**, no una oferta o un embudo.
+Método de un episodio sobre el rol «marketing engineer» (ver `references/fuentes.md`). Convierte señales del mercado (llamadas, tickets, bajas, datos de uso) en pipeline con agentes de IA, datos, código y criterio, y lo guarda en un repositorio o carpeta que acumula aprendizaje. Complementa a `vender-servicios-premium` (oferta, embudos, llamadas): úsala cuando el trabajo sea construir el **sistema que aprende**, no una oferta o un embudo.
 
 Las cifras de sueldos y los nombres de herramientas del episodio son afirmaciones del autor; trátalos como opciones.
 

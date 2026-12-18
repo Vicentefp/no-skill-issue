@@ -81,4 +81,4 @@ Resumen del diagnóstico (3 líneas) → entregable de la etapa → supuestos �
 - `references/ficha-original.md`: ficha depurada con citas por minuto, separando regla, opinión y huecos.
 - `references/detalle-*.md`: lee solo el de la etapa elegida.
 - Segunda fuente (curso 2, modelo de socio-operador de creadores): `detalle-2a-nicho-prospeccion-cierre.md` (nicho, captación, mensajes, automatización con asistentes, llamada, contrato), `detalle-2b-pagos-oferta-comunidad.md` (pagos, financiación, tipos de oferta, comunidad de ticket bajo), `detalle-2c-pagina-vssl-formulario-postreserva.md` (página, VSSL, formulario, asistencia) y `detalle-2d-ventas-crm-contenido-ads.md` (equipo de ventas, marco de ventas, CRM, lanzamiento, retención, contenido orgánico y YouTube, anuncios).
-- Para montar un sistema de aprendizaje con agentes de IA usa `marketing-engineer-growth-os`.
+- Para montar un sistema de aprendizaje con agentes de IA usa `investigar-mercado-con-ia`.
