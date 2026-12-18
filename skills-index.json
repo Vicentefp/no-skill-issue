@@ -122,12 +122,12 @@
     },
     {
       "id": "SK-006",
-      "nombre": "vender-servicios-premium",
+      "nombre": "vender-ofertas-alto-valor",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/vender-servicios-premium/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/vender-servicios-premium/SKILL.md",
-      "objetivo": "Diagnosticar el cuello de botella de ventas de un negocio de alto valor y producir el entregable de esa etapa.",
+      "ruta": "skills/Habilidades personales/vender-ofertas-alto-valor/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/vender-ofertas-alto-valor/SKILL.md",
+      "objetivo": "Diagnosticar el cuello de botella de ventas de un negocio de alto valor (servicio, programa o producto) y producir el entregable de esa etapa.",
       "capacidades": [
         "Investigación de mercado y documentos de contexto para IA",
         "Oferta, niveles, precio, garantía y bonos",
@@ -140,7 +140,8 @@
         "Llamada de cierre, condiciones y contrato",
         "Pagos, financiación y tipos de oferta",
         "VSSL, formulario, post-reserva y marco de seguimiento",
-        "Equipo de ventas, contenido orgánico y estrategia de YouTube"
+        "Equipo de ventas, contenido orgánico y estrategia de YouTube",
+        "Ampliaciones y nueva información"
       ],
       "entradas": [
         "Descripción del negocio y su oferta",
@@ -154,7 +155,8 @@
         "Curso largo de info operating (6 h 34 min), transcripción capturada el 2026-12-18"
       ],
       "nombres_anteriores": [
-        "crecimiento-negocio-ticket-alto"
+        "crecimiento-negocio-ticket-alto",
+        "vender-servicios-premium"
       ]
     },
     {
@@ -170,7 +172,8 @@
         "Memo semanal con evidencia",
         "Fichas de trabajo y entrenamiento de agentes",
         "Seis sistemas: verdad del cliente, contenido, señales de prospección, pruebas creativas, visibilidad en IA, cabina",
-        "Plan de 30 días y vías de monetización"
+        "Plan de 30 días y vías de monetización",
+        "Ampliaciones y nueva información"
       ],
       "entradas": [
         "Descripción del negocio y cliente ideal",
@@ -188,12 +191,12 @@
     },
     {
       "id": "SK-008",
-      "nombre": "agente-ia-soporte-email",
+      "nombre": "agente-ia-soporte-clientes",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/agente-ia-soporte-email/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-ia-soporte-email/SKILL.md",
-      "objetivo": "Construir y desplegar de punta a punta un agente de soporte por correo con IA, deteniéndose solo para cuentas, claves, pagos y consentimientos.",
+      "ruta": "skills/Habilidades personales/agente-ia-soporte-clientes/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-ia-soporte-clientes/SKILL.md",
+      "objetivo": "Construir y desplegar de punta a punta un agente de soporte con IA (correo primero, otros canales después), deteniéndose solo para cuentas, claves, pagos y consentimientos.",
       "capacidades": [
         "Proyecto FastAPI y acceso a Gmail API",
         "Poller y base en Supabase con migraciones",
@@ -201,7 +204,8 @@
         "Canalización de IA con clasificador, agente, reglas y decisión",
         "Evals con conjunto dorado",
         "Servidor con SSH, cortafuegos y Docker",
-        "Panel React de administración"
+        "Panel React de administración",
+        "Ampliaciones y nueva información"
       ],
       "entradas": [
         "Negocio y tipos de consulta de soporte",
@@ -214,6 +218,7 @@
         "Curso en video AI engineering full stack, transcripción capturada el 2026-12-18"
       ],
       "nombres_anteriores": [
+        "agente-ia-soporte-email",
         "agente-soporte-email-fullstack"
       ]
     },
@@ -224,7 +229,7 @@
       "entorno": "multientorno",
       "ruta": "skills/Habilidades personales/crear-app-web-con-cobros/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-app-web-con-cobros/SKILL.md",
-      "objetivo": "Llevar una app web con valor basado en IA hasta estar en línea y cobrando, deteniéndose solo para cuentas, claves, facturación y tarjeta.",
+      "objetivo": "Llevar una app web (con IA o sin ella) hasta estar en línea y cobrando, deteniéndose solo para cuentas, claves, facturación y tarjeta.",
       "capacidades": [
         "Valor y pantallas en un constructor de IA",
         "Paso a editor local con GitHub y ramas",
@@ -232,7 +237,8 @@
         "Registro de usuarios con Firebase",
         "Funciones en la nube con límites",
         "Cobro con Stripe y webhook",
-        "Mantenimiento y salida en vivo"
+        "Mantenimiento y salida en vivo",
+        "Ampliaciones y nueva información"
       ],
       "entradas": [
         "Idea de la app y su valor",

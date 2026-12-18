@@ -1,11 +1,13 @@
 ---
-name: vender-servicios-premium
-description: "Ayuda a conseguir más clientes y vender más caro un servicio, programa o producto de alto valor (consultoría, formación, agencia, servicios profesionales). Detecta en qué etapa está el problema y entrega lo que falta: investigación de mercado, oferta y precio, anuncios, embudos (video de ventas, webinar, comunidad gratuita, mensajes directos), llamadas de venta, métricas y prospección. Úsala cuando el usuario diga «cómo consigo más clientes», «mi oferta no vende», «cuánto cobrar», «arma un embudo», «guion de webinar o de video de ventas», «por qué no reservan la llamada», «qué métricas miro» o «anuncios para captar clientes», aunque no mencione el curso."
+name: vender-ofertas-alto-valor
+description: "Ayuda a conseguir más clientes y a vender más caro un servicio, programa o producto de alto valor (consultoría, formación, agencia, servicios profesionales, productos de varios miles de dólares). Detecta en qué etapa está el problema y entrega lo que falta: investigación de mercado, oferta y precio, anuncios, embudos (video de ventas, webinar, comunidad gratuita, mensajes directos), llamadas de venta, métricas y prospección. Úsala cuando el usuario diga «cómo consigo más clientes», «mi oferta no vende», «cuánto cobrar», «arma un embudo», «guion de webinar o de video de ventas», «por qué no reservan la llamada», «qué métricas miro» o «anuncios para captar clientes», aunque no mencione el curso."
 ---
 
-# Crecimiento para negocios de ticket alto
+# Vender ofertas de alto valor
 
 Método adaptado de dos cursos de operación de crecimiento (ver `references/fuentes.md`; el curso 1 es «growth operating A to Z» y el curso 2 un curso largo de «info operating»). El autor lo aplica a creadores de contenido; aquí se generaliza a cualquier negocio que vende algo de varios miles de dólares con llamada de ventas. Produce un entregable concreto por etapa (oferta con precio, guion, estructura de embudo, plan de anuncios, panel de métricas), no consejos sueltos.
+
+**Alcance:** sirve para servicios, programas y productos de precio alto que se venden con una conversación o solicitud (consultoría, formación, agencias, software a medida). Oferta, tráfico, anuncios y métricas se aplican también a otros negocios. Los embudos con llamada de ventas, el cierre y el seguimiento de reservas no tienen sentido en un producto barato que se compra solo; ahí usa la parte que aplique e indica que el resto no corresponde.
 
 Las cifras del curso (tasa de cierre, precios, volumen de anuncios) son **puntos de partida del autor**, no reglas. Dilo cuando las uses y contrástalas con los datos del usuario.
 
@@ -82,3 +84,12 @@ Resumen del diagnóstico (3 líneas) → entregable de la etapa → supuestos �
 - `references/detalle-*.md`: lee solo el de la etapa elegida.
 - Segunda fuente (curso 2, modelo de socio-operador de creadores): `detalle-2a-nicho-prospeccion-cierre.md` (nicho, captación, mensajes, automatización con asistentes, llamada, contrato), `detalle-2b-pagos-oferta-comunidad.md` (pagos, financiación, tipos de oferta, comunidad de ticket bajo), `detalle-2c-pagina-vssl-formulario-postreserva.md` (página, VSSL, formulario, asistencia) y `detalle-2d-ventas-crm-contenido-ads.md` (equipo de ventas, marco de ventas, CRM, lanzamiento, retención, contenido orgánico y YouTube, anuncios).
 - Para montar un sistema de aprendizaje con agentes de IA usa `investigar-mercado-con-ia`.
+
+## Ampliar esta skill con información nueva
+Esta skill está pensada para crecer. Lo que ya tiene no se borra ni se reescribe: se suma.
+- Guarda cada aporte nuevo (otro curso, video, nota propia, resultado de un caso real) en `references/ampliaciones.md`, o en un `references/detalle-<tema>.md` nuevo si es largo.
+- Anota siempre la fuente y la fecha, y separa **regla**, **opinión del autor** y **dato por verificar**.
+- Si algo contradice lo que ya hay, deja las dos posturas con su fuente y pregunta al usuario cuál seguir; no elijas por tu cuenta.
+- Añade el aporte a la matriz de `references/ficha-original.md` y enlázalo desde la sección Referencias de este archivo.
+- Lo que sea del autor o del usuario y no de la fuente original se marca como `[complemento]`.
+- `references/ampliaciones.md`: aportes nuevos que se suman a esta skill (ver «Ampliar esta skill con información nueva»).

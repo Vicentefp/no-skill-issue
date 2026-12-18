@@ -1,9 +1,9 @@
 ---
-name: agente-ia-soporte-email
-description: "Construye y publica un agente de IA que responde los correos de soporte de un negocio: lee Gmail, clasifica cada consulta, responde lo seguro y pasa a una persona lo dudoso, con base de datos, pruebas automáticas, servidor y panel de administración. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, pagar el servidor y dar permisos. Úsala cuando el usuario diga «automatiza el soporte por email con IA», «quiero que la IA responda mis correos», «construye un agente de atención al cliente», «despliega esto en un servidor», «agrega pruebas a mi agente» o «panel para editar las respuestas»."
+name: agente-ia-soporte-clientes
+description: "Construye y publica un agente de IA que atiende consultas de clientes de un negocio: lee los mensajes (el curso lo muestra con correo de Gmail, y el mismo diseño sirve para otros canales), clasifica cada consulta, responde lo seguro y pasa a una persona lo dudoso, con base de datos, pruebas automáticas, servidor y panel de administración. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, pagar el servidor y dar permisos. Úsala cuando el usuario diga «automatiza el soporte con IA», «quiero que la IA responda a mis clientes», «responde mis correos o mensajes automáticamente», «construye un agente de atención al cliente», «despliega esto en un servidor», «agrega pruebas a mi agente» o «panel para editar las respuestas»."
 ---
 
-# Agente de soporte por correo con IA (de punta a punta)
+# Agente de soporte al cliente con IA (de punta a punta)
 
 Método del curso «AI engineering full stack» (ver `references/fuentes.md`). Resultado: un sistema que lee correos, clasifica, responde con una base de conocimiento, escala a una persona cuando algo no es seguro, se mide con evals, corre en un servidor propio y tiene un panel de administración. Ejemplo del curso: una vendedora de Amazon ficticia; se generaliza a cualquier negocio con soporte manual.
 
@@ -16,6 +16,8 @@ Método del curso «AI engineering full stack» (ver `references/fuentes.md`). R
 - Pegar secretos en `.env`: indica el archivo y la variable; el usuario pone el valor. No repitas secretos en el chat.
 - Enviar correos de prueba reales desde su Gmail, abrir el acceso del servidor a su IP, o cualquier acción en un servicio externo: pedir un «sí» explícito antes.
 - Recomendar siempre una **cuenta de Gmail de prueba**, no el buzón real.
+
+**Alcance y otros canales.** El curso construye el agente sobre correo de Gmail. Solo las fases 2 a 4 (acceso a Gmail, cliente y poller) dependen del canal; de la fase 5 en adelante (base de datos, guardas, base de conocimiento, canalización de IA, evals, servidor, panel) el diseño es el mismo. `[complemento, no está en el curso]` Para otro canal (chat web, formulario, mensajería, redes) cambia solo el conector de entrada y salida, mantén los tickets, las guardas anti-bucle, la escalada a persona y los evals, y repite la comprobación de esas fases con el canal nuevo. Verifica en la documentación vigente de cada canal sus permisos y límites antes de construir; no los inventes.
 
 ## Antes de empezar
 Pregunta solo lo que falte: sistema operativo (Windows/macOS/Linux, cambia algunos comandos), si ya tiene Python 3.13, Node 22+, Git, uv y la CLI de Supabase, proveedor de modelos elegido, y si usará el negocio de ejemplo o el suyo (productos, tipos de problema, reglas de escalado). Si el usuario tiene ya un sistema de tickets, el conector de Gmail se cambiaría por el suyo (nota del curso).
@@ -69,3 +71,12 @@ Estado por fase (hecho / pendiente del usuario / bloqueado) → resultados de ca
 ## Referencias
 - `references/fuentes.md` y `references/ficha-original.md`: procedencia y matriz de cobertura.
 - `references/detalle-1-base-y-gmail.md` · `detalle-2-poller-base-guardas.md` · `detalle-3-ia-y-evals.md` · `detalle-4-servidor-despliegue-panel.md`.
+
+## Ampliar esta skill con información nueva
+Esta skill está pensada para crecer. Lo que ya tiene no se borra ni se reescribe: se suma.
+- Guarda cada aporte nuevo (otro curso, video, nota propia, resultado de un caso real) en `references/ampliaciones.md`, o en un `references/detalle-<tema>.md` nuevo si es largo.
+- Anota siempre la fuente y la fecha, y separa **regla**, **opinión del autor** y **dato por verificar**.
+- Si algo contradice lo que ya hay, deja las dos posturas con su fuente y pregunta al usuario cuál seguir; no elijas por tu cuenta.
+- Añade el aporte a la matriz de `references/ficha-original.md` y enlázalo desde la sección Referencias de este archivo.
+- Lo que sea del autor o del usuario y no de la fuente original se marca como `[complemento]`.
+- `references/ampliaciones.md`: aportes nuevos que se suman a esta skill (ver «Ampliar esta skill con información nueva»).

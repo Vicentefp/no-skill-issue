@@ -5,7 +5,7 @@ description: "Monta un sistema semanal de marketing con agentes de IA que aprend
 
 # Marketing engineer: Growth OS con agentes
 
-Método de un episodio sobre el rol «marketing engineer» (ver `references/fuentes.md`). Convierte señales del mercado (llamadas, tickets, bajas, datos de uso) en pipeline con agentes de IA, datos, código y criterio, y lo guarda en un repositorio o carpeta que acumula aprendizaje. Complementa a `vender-servicios-premium` (oferta, embudos, llamadas): úsala cuando el trabajo sea construir el **sistema que aprende**, no una oferta o un embudo.
+Método de un episodio sobre el rol «marketing engineer» (ver `references/fuentes.md`). Convierte señales del mercado (llamadas, tickets, bajas, datos de uso) en pipeline con agentes de IA, datos, código y criterio, y lo guarda en un repositorio o carpeta que acumula aprendizaje. Complementa a `vender-ofertas-alto-valor` (oferta, embudos, llamadas): úsala cuando el trabajo sea construir el **sistema que aprende**, no una oferta o un embudo.
 
 Las cifras de sueldos y los nombres de herramientas del episodio son afirmaciones del autor; trátalos como opciones.
 
@@ -51,3 +51,12 @@ Estructura creada → primer memo con evidencia → ficha del agente → prueba 
 - `references/detalle-seis-sistemas.md`: los seis sistemas, el ejemplo de software para contratistas de climatización y el flujo de SEO con datos en vivo.
 - `references/detalle-herramientas.md`: pila de herramientas y cuándo usar cada tipo.
 - `references/detalle-plan-y-monetizacion.md`: plan de 30 días, formas de ganar dinero y contexto del rol.
+
+## Ampliar esta skill con información nueva
+Esta skill está pensada para crecer. Lo que ya tiene no se borra ni se reescribe: se suma.
+- Guarda cada aporte nuevo (otro curso, video, nota propia, resultado de un caso real) en `references/ampliaciones.md`, o en un `references/detalle-<tema>.md` nuevo si es largo.
+- Anota siempre la fuente y la fecha, y separa **regla**, **opinión del autor** y **dato por verificar**.
+- Si algo contradice lo que ya hay, deja las dos posturas con su fuente y pregunta al usuario cuál seguir; no elijas por tu cuenta.
+- Añade el aporte a la matriz de `references/ficha-original.md` y enlázalo desde la sección Referencias de este archivo.
+- Lo que sea del autor o del usuario y no de la fuente original se marca como `[complemento]`.
+- `references/ampliaciones.md`: aportes nuevos que se suman a esta skill (ver «Ampliar esta skill con información nueva»).

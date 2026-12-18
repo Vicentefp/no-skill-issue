@@ -1,6 +1,6 @@
 ---
 name: crear-app-web-con-cobros
-description: "Lleva una idea de aplicación web con IA hasta estar en línea y cobrando suscripciones: primero el producto con datos de ejemplo, luego registro de usuarios, base de datos, funciones en el servidor, pagos con tarjeta y lanzamiento. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, activar la facturación y pagar con tu tarjeta. Úsala cuando el usuario diga «hazme una app con IA y suscripciones», «quiero lanzar mi propio SaaS», «cómo cobro con Stripe», «arma el registro y la base de datos», «cómo fijo precios por créditos», «prepara mi app para producción» o «no sé programar pero quiero una app», aunque no mencione el curso."
+description: "Lleva una idea de aplicación web (con IA o sin ella) hasta estar en línea y cobrando suscripciones: primero el producto con datos de ejemplo, luego registro de usuarios, base de datos, funciones en el servidor, pagos con tarjeta y lanzamiento. Sirve para cualquier app web con planes o créditos, no solo la del curso. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, activar la facturación y pagar con tu tarjeta. Úsala cuando el usuario diga «hazme una app con IA y suscripciones», «quiero lanzar mi propio SaaS», «cómo cobro con Stripe», «arma el registro y la base de datos», «cómo fijo precios por créditos», «prepara mi app para producción» o «no sé programar pero quiero una app», aunque no mencione el curso."
 ---
 
 # App web con IA, Firebase y Stripe (de punta a punta)
@@ -17,13 +17,15 @@ Método del curso de Corbin Brown (ver `references/fuentes.md`). Resultado: una 
 - Desplegar a producción, abrir dominios o enviar correos reales: pide un «sí» explícito.
 - Asesoría legal (términos, privacidad, cookies): recomendar a un profesional; no es asesoría legal.
 
+**Alcance.** El ejemplo del curso es un editor de imágenes con IA, pero las fases valen para cualquier app web con cuentas de usuario y cobros: la parte de IA es opcional y el «flujo central» es el de tu producto. Firebase y Stripe son las herramientas que elige el curso. `[complemento, no está en el curso]` Si el usuario prefiere otro servidor, base de datos o proveedor de pagos, conserva las fases y sus comprobaciones y cambia solo la herramienta; consulta la documentación vigente de la que elija y avisa de lo que el curso no cubre.
+
 ## Antes de empezar
 Pide solo lo que falte: la idea y el valor que la gente pagaría, sistema operativo, si ya existe código (del constructor o propio), proveedor de modelos, y si habrá equipos o solo usuarios individuales (cambia el diseño de rutas). Decide mercado y precio con el usuario.
 
 ## Fases y comprobaciones
 | Fase | Resultado | Cómo se verifica | Detalle |
 |---|---|---|---|
-| 0–1. Stack y valor | Producto funcionando con datos de ejemplo | Flujo principal (subir → pedir a la IA → exportar) funciona | `detalle-1` |
+| 0–1. Stack y valor | Producto funcionando con datos de ejemplo | El flujo central de tu producto funciona (en el curso: subir → pedir a la IA → exportar) | `detalle-1` |
 | 2. Pantallas y paso al editor | App local, repo privado, rama de trabajo | La app corre en local igual que en el constructor | `detalle-2` |
 | 3. Arquitectura del front | Carpetas, rutas, páginas de login y ajustes, SEO | Rutas `/`, `/studio`, `/login`, `/settings` y 404 | `detalle-2` |
 | 4. Preparar el back end | Esquema `.md`, limpieza, backlog | Cada dato variable aparece en el esquema | `detalle-3` |
@@ -68,3 +70,12 @@ Estado por fase (hecho / pendiente del usuario / bloqueado) → resultados de la
 ## Referencias
 - `references/fuentes.md` y `references/ficha-original.md`: procedencia y matriz de cobertura por capítulo.
 - `references/detalle-1-stack-y-valor.md` · `detalle-2-ui-y-migracion.md` · `detalle-3-backend-y-datos.md` · `detalle-4-funciones-cobro-lanzamiento.md`.
+
+## Ampliar esta skill con información nueva
+Esta skill está pensada para crecer. Lo que ya tiene no se borra ni se reescribe: se suma.
+- Guarda cada aporte nuevo (otro curso, video, nota propia, resultado de un caso real) en `references/ampliaciones.md`, o en un `references/detalle-<tema>.md` nuevo si es largo.
+- Anota siempre la fuente y la fecha, y separa **regla**, **opinión del autor** y **dato por verificar**.
+- Si algo contradice lo que ya hay, deja las dos posturas con su fuente y pregunta al usuario cuál seguir; no elijas por tu cuenta.
+- Añade el aporte a la matriz de `references/ficha-original.md` y enlázalo desde la sección Referencias de este archivo.
+- Lo que sea del autor o del usuario y no de la fuente original se marca como `[complemento]`.
+- `references/ampliaciones.md`: aportes nuevos que se suman a esta skill (ver «Ampliar esta skill con información nueva»).
