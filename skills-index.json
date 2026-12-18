@@ -338,6 +338,34 @@
       "fuentes": [
         "Cinco videos de estrategia, posicionamiento, cinco ventajas, 12 reglas prácticas y primeros 100 000, capturados el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-013",
+      "nombre": "agente-cerrador-de-ventas",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agente-cerrador-de-ventas/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-cerrador-de-ventas/SKILL.md",
+      "objetivo": "Conducir una venta de principio a fin con un agente de IA: guion, objeciones, ciclo de cierre, reserva de siguiente paso y referidos, con guardarraíles y autoauditoría.",
+      "capacidades": [
+        "Marco previo y guion en cuatro etapas",
+        "Descubrimiento con ciclo del dolor y propuesta corta",
+        "Ciclo de cierre: cinco cierres universales y cinco objeciones",
+        "Fin de llamada: BAM FAM y referidos",
+        "Nota de traspaso y lista de control por etapa",
+        "Límites autorizados y escalamiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Nota de traspaso del prospecto",
+        "Catálogo, precios y límites autorizados"
+      ],
+      "salidas": [
+        "Conversación de venta conducida y registro con resultado y causa del fallo"
+      ],
+      "fuentes": [
+        "Video del equipo de ventas de 100 millones (caps. 6, 23 y 24), capturado el 2026-12-18"
+      ]
     }
   ]
 }
