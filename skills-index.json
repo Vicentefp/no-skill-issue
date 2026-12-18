@@ -207,6 +207,34 @@
       "fuentes": [
         "Curso en video AI engineering full stack, transcripción capturada el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-009",
+      "nombre": "app-web-ia-firebase-stripe",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/app-web-ia-firebase-stripe/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/app-web-ia-firebase-stripe/SKILL.md",
+      "objetivo": "Llevar una app web con valor basado en IA hasta estar en línea y cobrando, deteniéndose solo para cuentas, claves, facturación y tarjeta.",
+      "capacidades": [
+        "Valor y pantallas en un constructor de IA",
+        "Paso a editor local con GitHub y ramas",
+        "Esquema de datos y reglas",
+        "Registro de usuarios con Firebase",
+        "Funciones en la nube con límites",
+        "Cobro con Stripe y webhook",
+        "Mantenimiento y salida en vivo"
+      ],
+      "entradas": [
+        "Idea de la app y su valor",
+        "Cuentas y claves que aporta el usuario"
+      ],
+      "salidas": [
+        "App probada en emuladores con comprobación por fase"
+      ],
+      "fuentes": [
+        "Curso en video How To Build a Real App with AI in 6 hours, capturado el 2026-12-18"
+      ]
     }
   ]
 }
