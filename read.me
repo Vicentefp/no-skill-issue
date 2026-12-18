@@ -21,25 +21,29 @@ puedes indicar nombres concretos o una subcarpeta para trabajar por lotes.
 
 Qué contiene la carpeta
 
-- skills/ guarda los procedimientos propios de la biblioteca.
-- skills-index.json es el único catálogo. Incluye las tres skills de Claude
-  que compartiste como referencias externas. Sus archivos permanecen en Claude.
-  La entrada de analizar-transcripciones apunta a la copia de esta biblioteca.
+- skills/ guarda la versión principal de cada skill con todos sus recursos.
+- C:\Users\vicen\.agents\skills contiene la copia compartida para los
+  asistentes que buscan skills en esa ubicación.
+- skills-index.json contiene una entrada por skill. El campo ruta apunta a
+  la versión principal y ruta_compartida indica dónde está la copia.
 - transcripciones/ guarda los textos de trabajo. Git los excluye para que el
   contenido original quede fuera del historial. Conserva tus propios respaldos.
 
 Cómo acumular mejoras
 
-Cuando apruebes guardar un cambio, actualiza la skill y su entrada en el índice
-en el mismo commit de Git. Mantén el mismo id al mejorar una skill. Indica qué
-fuente aportó el cambio y en qué minuto o sección. No dupliques lo que ya existe.
-El índice contiene capacidades reales, nunca propuestas pendientes.
+Pide «Usa crear-skill para preparar esta mejora». Cuando apruebes guardarla,
+crear-skill debe actualizar ambas carpetas, comparar los archivos y guardar
+la versión principal y su entrada del índice en el mismo commit de Git.
+Si las copias difieren antes de empezar, debe preguntarte cómo conciliarlas.
+Los cambios manuales fuera de ese flujo no se sincronizan por sí solos.
 
 Git conserva el historial local de esta carpeta. En una terminal aquí, usa
 git log --oneline para ver los cambios y git show para revisar el último.
-No hay publicación automática. Los archivos externos de Claude quedan fuera
-de este historial. Para adaptar uno, guarda la versión de Hermes en skills/
-solo cuando lo decidas y actualiza la entrada correspondiente.
+No hay publicación automática. Las copias externas a la biblioteca quedan
+fuera de este historial.
 
-La skill se puede leer desde la ruta del mensaje de arriba. No requiere crear
-un perfil. Para activarla como comando de Hermes haría falta instalarla allí.
+Si un asistente no detecta .agents o tiene otra skill con el mismo nombre,
+indícale el archivo exacto. Por ejemplo, para usar la versión de esta biblioteca
+en Hermes con acceso local, pega el siguiente mensaje.
+
+Lee C:\Users\vicen\Documents\biblioteca-conocimiento\skills\crear-skill\SKILL.md y guíame para preparar una skill. Antes de guardar, muéstrame la propuesta.

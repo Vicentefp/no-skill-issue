@@ -3,9 +3,10 @@
     {
       "id": "SK-001",
       "nombre": "ver-video",
-      "ubicacion": "externa",
-      "entorno": "Claude",
-      "ruta": "C:/Users/vicen/.claude/skills/ver-video/SKILL.md",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/ver-video/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/ver-video/SKILL.md",
       "objetivo": "Obtener evidencia de un video para responder preguntas sobre su contenido.",
       "capacidades": [
         "Extraer subtítulos o transcribir audio",
@@ -24,15 +25,17 @@
     {
       "id": "SK-002",
       "nombre": "crear-skill",
-      "ubicacion": "externa",
-      "entorno": "Claude",
-      "ruta": "C:/Users/vicen/.claude/skills/crear-skill/SKILL.md",
-      "objetivo": "Convertir fuentes en una skill reutilizable para Claude Code.",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/crear-skill/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-skill/SKILL.md",
+      "objetivo": "Crear o mejorar una skill a partir de fuentes y guardar la versión aprobada en la biblioteca y en .agents.",
       "capacidades": [
         "Extraer pasos, decisiones y criterios con sus fuentes",
         "Identificar vacíos y contradicciones",
         "Diseñar o actualizar una skill",
-        "Verificar fidelidad y preparar la instalación"
+        "Verificar fidelidad y comprobar las dos copias completas",
+        "Actualizar una sola entrada en el índice y registrar el cambio en Git"
       ],
       "entradas": [
         "Fuentes o ficha de un método",
@@ -40,16 +43,17 @@
       ],
       "salidas": [
         "Ficha de conocimiento",
-        "Skill de Claude Code"
+        "Skill verificada en la biblioteca y en .agents/skills"
       ],
       "fuentes": []
     },
     {
       "id": "SK-003",
       "nombre": "skill-creator",
-      "ubicacion": "externa",
-      "entorno": "Claude",
-      "ruta": "C:/Users/vicen/.claude/skills/skill-creator/SKILL.md",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/skill-creator/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/skill-creator/SKILL.md",
       "objetivo": "Diseñar, probar y perfeccionar skills.",
       "capacidades": [
         "Crear borradores de skills",
@@ -70,8 +74,9 @@
       "id": "SK-004",
       "nombre": "analizar-transcripciones",
       "ubicacion": "local",
-      "entorno": "Hermes",
+      "entorno": "multientorno",
       "ruta": "skills/analizar-transcripciones/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/analizar-transcripciones/SKILL.md",
       "objetivo": "Cruzar transcripciones entre sí y con el catálogo para recomendar qué crear o complementar.",
       "capacidades": [
         "Extraer procedimientos con evidencia",
