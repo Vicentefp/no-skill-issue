@@ -7,20 +7,23 @@
       "entorno": "multientorno",
       "ruta": "skills/ver-video/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/ver-video/SKILL.md",
-      "objetivo": "Obtener evidencia de un video para responder preguntas sobre su contenido.",
+      "objetivo": "Analizar videos en modo inteligente y comprobar si se puede repetir lo enseñado.",
       "capacidades": [
         "Extraer subtítulos o transcribir audio",
-        "Localizar momentos por marca de tiempo",
-        "Contrastar lo que se dice con fotogramas"
+        "Localizar señales verbales y pasos incompletos por marca de tiempo",
+        "Combinar cambios de escena con muestras periódicas incluso durante silencios",
+        "Revisar los intervalos dudosos con mayor detalle",
+        "Distinguir lo dicho, lo observado, las inferencias y los vacíos por tarea"
       ],
       "entradas": [
         "URL o archivo de video",
         "Pregunta opcional"
       ],
       "salidas": [
-        "Informe con evidencia temporal o transcripción y fotogramas"
+        "Respuesta en el chat con evidencia temporal y límites de la revisión",
+        "Procedimientos y vacíos para analizar-transcripciones cuando se solicite"
       ],
-      "fuentes": []
+      "fuentes": ["Modo inteligente aprobado por el usuario el 18 de diciembre de 2026"]
     },
     {
       "id": "SK-002",
