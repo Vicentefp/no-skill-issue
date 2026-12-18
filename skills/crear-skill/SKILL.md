@@ -1,17 +1,25 @@
 ---
 name: crear-skill
-description: "Convierte videos, transcripciones, documentos o explicaciones en skills reutilizables. Úsala al pedir crear una skill, guardar un método o complementar una skill existente. Compara con el índice y, tras aprobación, guarda en la biblioteca y en .agents/skills."
+description: "Crea, mejora, prueba y empaqueta skills. Úsala para convertir videos o documentos en procedimientos, evaluar resultados, comparar versiones a ciegas u optimizar cuándo se activa una skill. Conserva el índice y las copias de la biblioteca y .agents tras la aprobación."
 ---
 
-# /crear-skill — del contenido a una skill
+# Crear, mejorar y evaluar skills
 
-Extrae un procedimiento aplicable, con pasos, criterios y comprobaciones. Habla en español salvo que el usuario prefiera otro idioma. Si solicita análisis, una propuesta o un borrador, entrégalo en el chat y detente antes de escribir archivos. No presupongas permiso para instalar, publicar o conectar servicios.
+Habla en español salvo que el usuario prefiera otro idioma. Decide con el usuario una cosa a la vez, con opciones breves y una recomendación razonada. Reutiliza lo que ya explicó. Si solicita análisis, una propuesta o un borrador, entrégalo en el chat y detente antes de guardar. No presupongas permiso para instalar, publicar o conectar servicios.
+
+## Empieza por lo que pidió el usuario
+
+- Para convertir material en un procedimiento, empieza en la fase 0. Para crear desde una idea, identifica el objetivo, cuándo se activa, qué recibe y qué debe entregar. Omite la extracción de fuentes si no corresponde.
+- Para mejorar una skill existente, lee su versión actual y el índice. Conserva una copia de referencia antes de editar. Continúa en la fase 2 con el cambio solicitado.
+- Para probar, comparar, mejorar la activación o empaquetar, ve directamente a la fase 5. No exijas una transcripción ni repitas la entrevista. Si solo pidieron evaluar, muestra los resultados sin cambiar la skill evaluada.
+
+El método avanzado de skill-creator está integrado. Todas las herramientas y guías se resuelven desde la carpeta que contiene este SKILL.md. No necesitas cargar otro creador. La [guía avanzada](references/guia-avanzada.md) amplía cada técnica. Sigue los permisos y destinos de este documento al aplicarla.
 
 ## Dónde guardar cada skill
 
 - Biblioteca principal con Git: `C:/Users/vicen/Documents/biblioteca-conocimiento`. Cada skill ocupa `skills/<nombre>/` y tiene una sola entrada en `skills-index.json`.
 - Copia compartida completa: `C:/Users/vicen/.agents/skills/<nombre>/`. Los entornos que exploran esta carpeta pueden descubrirla. Conserva los dos destinos en cada creación y mejora aprobada.
-- Usa las rutas del índice para localizar `skill-creator` (redacción y pruebas) y `ver-video` (evidencia audiovisual). Resuelve las rutas relativas desde la biblioteca. Prefiere la versión principal. Si el entorno carece de una herramienta, ofrece la alternativa más simple sin cambiar la configuración.
+- Usa la ruta de `ver-video` del índice cuando necesites evidencia audiovisual. Resuelve las rutas relativas del índice desde la biblioteca. Si el entorno carece de una herramienta, ofrece la alternativa más simple sin cambiar la configuración.
 - Si una instrucción de otra skill propone instalar en Claude, reemplaza esa sugerencia por el flujo de la fase 6. Una copia adicional en otro entorno requiere que el usuario la haya autorizado.
 
 ---
@@ -94,11 +102,11 @@ Principios de diseño (tomados del skill-creator):
 
 ---
 
-## Fase 4 — Escribir la skill con el método skill-creator
+## Fase 4 — Escribir y validar la skill
 
-1. Consulta `skills/skill-creator/SKILL.md` de la biblioteca, desde «Write the SKILL.md» hasta «Test Cases». Aprovecha su guía de escritura. Adapta los ejemplos al entorno del usuario.
+1. Consulta «Write the SKILL.md» y «Skill Writing Guide» en la [guía avanzada](references/guia-avanzada.md#write-the-skillmd). Escribe una descripción que distinga cuándo activarla de peticiones cercanas. Explica las decisiones difíciles con ejemplos realistas.
 2. Prepara el procedimiento en UTF-8 siguiendo [la plantilla](references/tipos-de-skill.md#plantilla-base-del-skillmd-generado). En mejoras, parte de la carpeta completa anterior y conserva referencias, recursos y scripts pertinentes. Para un borrador de chat, muestra el contenido y espera.
-3. Para una versión que se va a guardar, trabaja en una carpeta temporal separada. Desde la carpeta de `skill-creator` de la biblioteca valida con `python -B -m scripts.quick_validate "<ruta-absoluta-de-la-skill>"` o `py -B -m scripts.quick_validate "<ruta-absoluta-de-la-skill>"` en Windows. Comprueba también las referencias locales. Indica si faltó alguna prueba.
+3. Para una versión que se va a guardar, trabaja en una carpeta temporal separada. Desde la raíz de `crear-skill` valida con `python -B -m scripts.quick_validate "<ruta-absoluta-de-la-skill>"` o `py -B -m scripts.quick_validate "<ruta-absoluta-de-la-skill>"` en Windows. Comprueba también las referencias locales. Indica si faltó alguna prueba.
 4. Revisa que el procedimiento sea comprensible en distintos entornos y que los requisitos exclusivos de una herramienta queden explícitos.
 
 ---
@@ -114,7 +122,18 @@ Corrige lo que proceda.
 
 **b) Prueba rápida.** Usa dos peticiones realistas, una representativa y otra con un caso límite. Compara el resultado con la versión previa o sin la skill cuando sea posible. Distingue las pruebas ejecutadas de una revisión manual. Evita acciones reales en servicios externos durante las pruebas.
 
-**c) Evaluación completa (opcional; ofrécela si el proceso es crítico o el usuario pide rigor).** Sigue el ciclo completo de `skill-creator`: `evals/evals.json`, ejecuciones con y sin skill, `eval-viewer/generate_review.py` para que el usuario revise y, al final, la optimización de la descripción (`scripts.run_loop`).
+### Evaluación avanzada
+
+Elige la técnica que corresponda al encargo. Ejecuta los comandos desde la carpeta de este SKILL.md. Usa rutas absolutas para la skill evaluada y para los resultados. Guarda los experimentos fuera de las carpetas activas. Evita datos privados y costes no autorizados.
+
+1. **Casos y comparación.** Sigue «Test Cases» y «Running and evaluating test cases» de la [guía avanzada](references/guia-avanzada.md#test-cases) y los [formatos de resultados](references/schemas.md). Define peticiones realistas, archivos de entrada y criterios observables. Compara con y sin skill o contra la versión anterior en igualdad de condiciones. Aísla cada ejecución. Conserva salidas, tiempo y tokens disponibles.
+2. **Medición.** Aplica la [rúbrica de evaluación](agents/grader.md). Reúne los resultados con `py -B -m scripts.aggregate_benchmark "<iteración>" --skill-name "<nombre>"`. Presenta aciertos, variación, diferencias y costes observados. No inventes métricas ausentes. Usa el [análisis de resultados](agents/analyzer.md) para identificar fallos repetidos y criterios que no distinguen entre versiones.
+3. **Revisión e iteración.** Genera el visor con `py -B eval-viewer/generate_review.py "<iteración>" --skill-name "<nombre>" --benchmark "<iteración>/benchmark.json" --static "<salida>/revision.html"`. Para una segunda ronda añade `--previous-workspace "<iteración-anterior>"`. Hay también un visor interactivo sin `--static`. Recoge comentarios y vuelve a probar las mejoras aprobadas con casos nuevos y anteriores.
+4. **Comparación a ciegas.** Si se solicita, oculta qué versión produjo cada salida y usa el [comparador](agents/comparator.md) con un evaluador independiente autorizado. Revela las versiones después del veredicto y analiza por qué ganó una. Si falta independencia, descríbelo como revisión manual.
+5. **Activación.** Sigue «Description Optimization» de la [guía avanzada](references/guia-avanzada.md#description-optimization). Prepara solicitudes que deban activar la skill y otras parecidas que deban quedar fuera. Revisa los ejemplos con `assets/eval_review.html`. Los módulos `scripts.run_eval`, `scripts.improve_description` y `scripts.run_loop` usan la CLI de Claude. Comprueba su disponibilidad y autorización antes de ejecutarlos. Separa ejemplos de ajuste y de comprobación. Compara la descripción inicial con la candidata y muestra los errores de activación. Si falta la CLI, ofrece una revisión manual sin atribuirle mediciones automáticas.
+6. **Empaquetado.** Si se solicita, genera un archivo .skill en una carpeta externa con `py -B -m scripts.package_skill "<skill>" "<salida>"`. Verifica el contenido y que esté libre de secretos. Empaquetar no autoriza publicar.
+
+Para otras plataformas sustituye `py` por el intérprete de Python disponible. Si faltan herramientas o permisos, explica qué comprobaste y qué queda pendiente. Presenta el resultado en el chat y espera la elección del usuario antes de aplicar cambios adicionales.
 
 ---
 
@@ -123,7 +142,7 @@ Corrige lo que proceda.
 1. Comprueba el alcance aprobado y el estado de Git. Revisa si ya hay cambios locales o diferencias entre la biblioteca y la copia compartida antes de modificar nada. Si hay versiones divergentes, rutas redirigidas fuera de destino, nombres ocupados por otra skill o cambios ajenos que se solapan, explica la diferencia y espera una elección. No sobrescribas aportes ni borres carpetas para resolver conflictos.
 2. Prepara una carpeta completa con SKILL.md, recursos necesarios, licencias y referencias. Para métodos de fuentes, conserva la ficha depurada en `references/ficha-original.md` y la procedencia en `references/fuentes.md`. Mantén citas y complementos aceptados. Excluye secretos, cachés, rutas temporales y materiales privados innecesarios.
 3. Guarda la carpeta principal en `skills/<nombre>/` de la biblioteca y replica su contenido completo en `C:/Users/vicen/.agents/skills/<nombre>/`. En una actualización aplica únicamente los cambios aprobados. Conserva una copia de recuperación temporal de lo que vayas a reemplazar. Si falla un destino, informa del estado de ambos y evita registrar el trabajo como completo.
-4. Actualiza la única entrada de `skills-index.json`. Conserva el id al mejorar. Para una nueva, asigna el siguiente id SK libre. Usa `ruta` relativa a la biblioteca y `ruta_compartida` absoluta al SKILL.md de .agents. Conserva los campos existentes, actualiza capacidades, entradas, salidas y fuentes sin repetirlas. No registres los dos destinos como dos skills.
+4. Actualiza la única entrada de `skills-index.json`. Conserva el id al mejorar. Para una nueva, continúa desde el mayor id SK registrado, incluidos los `ids_integrados`. Reconoce también los `nombres_anteriores` al buscar duplicados. Usa `ruta` relativa a la biblioteca y `ruta_compartida` absoluta al SKILL.md de .agents. Conserva los campos existentes, actualiza capacidades, entradas, salidas y fuentes sin repetirlas. No registres los dos destinos como dos skills.
 5. Vuelve a leer el JSON. Verifica nombres e ids únicos y que ambas rutas existan. Compara la lista de archivos y el contenido de cada par, incluidos los recursos auxiliares. Comprueba que el nombre del manifiesto coincida con la carpeta. Si falla una comprobación, corrige solo tus cambios o informa del bloqueo.
 6. En la biblioteca, guarda en el mismo commit la carpeta aprobada y `skills-index.json`. Revisa el diff y limita el commit a esos archivos. No incluyas transcripciones ni cambios de terceros. Evita commits vacíos. El historial de Git cubre la versión principal. La copia compartida está fuera del repositorio.
 7. Responde en el chat con el cambio, las dos ubicaciones verificadas, las pruebas y el commit. Indica cualquier limitación. No prometas detección automática en un entorno que no hayas comprobado.

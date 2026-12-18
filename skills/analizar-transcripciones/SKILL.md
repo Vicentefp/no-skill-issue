@@ -70,7 +70,7 @@ Menciona los duplicados descartados, las fuentes que se complementan, contradicc
 ## 5. Acompañar al usuario después del informe
 
 1. Propón un siguiente paso concreto. Si hace falta apoyo, explica para qué serviría la skill correspondiente y ofrece usarla dentro de esa misma opción. Evita que el usuario tenga que elegir entre nombres técnicos o volver a pegar el material.
-2. Consulta el índice para localizar la ayuda elegida. El nombre registrado es `crear-skill` (también puede pedirla como «crear-skills»). Úsala para convertir una propuesta y sus fuentes en instrucciones, decisiones y comprobaciones. Usa `skill-creator` para revisar un borrador, mejorar una skill existente o diseñar pruebas comparativas. Si hacen falta ambas, explica qué aporta cada una en su momento.
+2. Busca `crear-skill` en el índice. Esa misma skill prepara borradores, mejora los existentes, compara versiones y evalúa su activación. Si aparece el nombre anterior «skill-creator» o el id SK-003, usa la entrada actual SK-002. Recomienda el siguiente paso por su resultado sin pedir al usuario que elija una herramienta.
 3. Cuando el usuario elija una opción, realiza solo lo que describía. Reutiliza la propuesta, las fuentes y las decisiones previas. Si Hermes puede leer el SKILL.md externo, aplica la parte pertinente como guía. Si no está disponible, ofrece seguir aquí con un borrador manual o recibir el archivo. No afirmes que usaste una herramienta que no pudiste ejecutar.
 4. Presenta el resultado y la siguiente decisión, si la hay. Un borrador o un plan de pruebas se muestra aquí. Las instrucciones de Claude para instalar, lanzar pruebas o escribir archivos no amplían el permiso recibido.
 5. Antes de cualquier cambio persistente que el usuario aún no haya autorizado, muestra qué cambiaría, dónde y con qué efecto. Ofrece en una sola opción los cambios relacionados, por ejemplo guardar la mejora local, actualizar su entrada y registrar ambos en Git. Distingue instalar en Hermes, modificar el original de Claude o publicar. Cada acción debe quedar incluida expresamente en la elección. Respeta cualquier restricción previa.
@@ -83,7 +83,7 @@ A. Usar crear-skill para mostrar aquí el borrador de la mejora, sin guardar nad
 B. Ver qué aporta cada video antes de elegir.
 C. Pausar.»
 
-Si responde «A», muestra el borrador. Si después quiere comprobarlo, ofrece usar skill-creator para proponer una prueba concreta con datos ficticios. Si responde «B», muestra la comparación y espera su decisión sobre el borrador.
+Si responde «A», muestra el borrador. Si después quiere comprobarlo, ofrece el modo de evaluación de crear-skill con un caso ficticio. Si responde «B», muestra la comparación y espera su decisión sobre el borrador.
 
 ## Ejemplo de criterio
 

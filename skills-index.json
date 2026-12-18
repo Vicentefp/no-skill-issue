@@ -29,44 +29,28 @@
       "entorno": "multientorno",
       "ruta": "skills/crear-skill/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-skill/SKILL.md",
-      "objetivo": "Crear o mejorar una skill a partir de fuentes y guardar la versión aprobada en la biblioteca y en .agents.",
+      "objetivo": "Crear, mejorar, evaluar y empaquetar skills, con una sola entrada por skill y dos copias verificadas.",
+      "nombres_anteriores": ["skill-creator"],
+      "ids_integrados": ["SK-003"],
       "capacidades": [
         "Extraer pasos, decisiones y criterios con sus fuentes",
         "Identificar vacíos y contradicciones",
         "Diseñar o actualizar una skill",
+        "Comparar versiones con pruebas, métricas, revisión visual y evaluación a ciegas",
+        "Optimizar la descripción y evaluar cuándo se activa la skill",
+        "Empaquetar una skill para reutilizarla",
         "Verificar fidelidad y comprobar las dos copias completas",
         "Actualizar una sola entrada en el índice y registrar el cambio en Git"
       ],
       "entradas": [
         "Fuentes o ficha de un método",
-        "Objetivo del usuario"
+        "Objetivo del usuario",
+        "Skill existente o casos de prueba"
       ],
       "salidas": [
         "Ficha de conocimiento",
-        "Skill verificada en la biblioteca y en .agents/skills"
-      ],
-      "fuentes": []
-    },
-    {
-      "id": "SK-003",
-      "nombre": "skill-creator",
-      "ubicacion": "local",
-      "entorno": "multientorno",
-      "ruta": "skills/skill-creator/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/skill-creator/SKILL.md",
-      "objetivo": "Diseñar, probar y perfeccionar skills.",
-      "capacidades": [
-        "Crear borradores de skills",
-        "Comparar versiones con ejemplos de prueba",
-        "Evaluar resultados y mejorar la activación"
-      ],
-      "entradas": [
-        "Requisitos o skill existente",
-        "Casos de uso"
-      ],
-      "salidas": [
-        "Skill nueva o revisada",
-        "Resultados de evaluación"
+        "Skill verificada en la biblioteca y en .agents/skills",
+        "Informe de evaluación, comparación o paquete .skill cuando se solicite"
       ],
       "fuentes": []
     },
@@ -85,7 +69,7 @@
         "Explicar cómo aplicar cada método y qué falta",
         "Presentar propuestas en el chat sin alterar la biblioteca",
         "Guiar una decisión a la vez con opciones breves y esperar la elección del usuario",
-        "Proponer crear-skill o skill-creator cuando haga falta preparar o revisar una propuesta"
+        "Usar crear-skill para preparar, revisar o evaluar la propuesta que el usuario elija"
       ],
       "entradas": [
         "Una o varias transcripciones",
