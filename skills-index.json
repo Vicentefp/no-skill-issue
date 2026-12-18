@@ -282,6 +282,35 @@
       "fuentes": [
         "Curso en video How to Build a Personal Brand (Full Course), capturado el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-011",
+      "nombre": "marketing-de-anuncios",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/marketing-de-anuncios/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/marketing-de-anuncios/SKILL.md",
+      "objetivo": "Planear y mejorar marketing con anuncios pagados: segmento y contraste, investigación del cliente, ganchos, pruebas, economía (CAC, LTV) y diagnóstico del embudo.",
+      "capacidades": [
+        "Contraste, sofisticación y segmento en mercado probado",
+        "Investigación del cliente con sus palabras y etapas de conciencia",
+        "Ganchos, anuncios y swipe de filosofía",
+        "Plan de prueba quitando variables",
+        "LTV, CAC máximo y razón LTV/CAC",
+        "Atribución y diagnóstico de restricciones del embudo",
+        "IA como multiplicador y clientes sintéticos",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Qué vende, a quién, precio y margen",
+        "Datos de gasto, clics, ventas y recompras si existen"
+      ],
+      "salidas": [
+        "Entregables de investigación, ganchos, hipótesis, cálculos y diagnóstico listos para usar"
+      ],
+      "fuentes": [
+        "Video 8 years of marketing advice in 70 minutes y video corto de ganchos con IA, capturados el 2026-12-18"
+      ]
     }
   ]
 }
