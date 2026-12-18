@@ -2,14 +2,16 @@ Biblioteca de Skills
 
 1. Pega o adjunta las transcripciones en el chat. También puedes indicar la
    ruta de archivos o de una carpeta externa que quieras analizar.
-2. Escribe «Cruza estas transcripciones con mis skills. Dime aquí qué puedo
-   reutilizar, qué conviene mejorar y qué falta crear».
-3. Elige una propuesta. El asistente te guía con una pregunta por vez.
-   Puedes responder con una letra, pedir más detalles o pausar.
+2. Pregunta «¿Qué podemos hacer con esto?». El asistente compara el material
+   con tus skills y te da una sola recomendación breve en el chat. Si ya
+   tienes cómo hacerlo, te dice qué usar y termina ahí.
+3. Si te propone crear o mejorar una skill, responde «sí, créala» o «dale».
+   Con eso basta para que crear-skill haga el cambio y lo compruebe.
+   Con «no, eso no» se detiene. Puedes pedir detalles cuando quieras.
 
 Si tu asistente no reconoce la skill, pega este mensaje junto al material.
 
-Lee "C:\Users\vicen\Documents\Biblioteca de Skills\skills\analizar-transcripciones\SKILL.md" y sigue sus instrucciones con el material que te compartí. Dame el informe aquí. Espera mi decisión antes de hacer cambios.
+Lee "C:\Users\vicen\Documents\Biblioteca de Skills\skills\analizar-transcripciones\SKILL.md" y dime en pocas líneas qué podemos hacer con este material. Espera mi decisión antes de hacer cambios.
 
 Cómo funciona
 
@@ -17,23 +19,22 @@ Cómo funciona
   combina cambios de escena con muestras periódicas y vuelve a mirar los pasos
   poco claros. Puedes pedir «Dime si podría repetir esta demostración y qué
   falta». Para omitir las imágenes, pide «solo la transcripción».
-- analizar-transcripciones compara varias fuentes y agrupa tareas repetidas.
-- find-skills busca primero entre tus skills. Si falta una capacidad, te
-  ofrece buscar alternativas públicas sin compartir tu material. Te explica
-  qué aporta cada alternativa y qué permisos requeriría.
+- analizar-transcripciones reúne tareas relacionadas en una misma solución.
+- find-skills busca primero entre tus skills. Solo busca alternativas públicas
+  con tu autorización, sin compartir tu material.
 - crear-skill prepara, prueba y guarda la opción que apruebes. También permite
   comparar versiones, mejorar la activación y empaquetar. La optimización
   automática de la activación requiere la CLI de Claude.
 
 Puedes empezar directamente con «Busca si tengo una skill para comparar
-precios» o «Usa crear-skill para mejorar la propuesta C1». Una búsqueda o
+precios» o «Usa crear-skill para mejorar mi análisis de reseñas». Una búsqueda o
 un borrador no autorizan instalaciones ni cambios.
 
 Dónde está cada cosa
 
 La biblioteca contiene las skills y un único catálogo, skills-index.json.
 Las transcripciones se leen desde el lugar que indiques y quedan fuera de la
-biblioteca. El informe se entrega en el chat.
+biblioteca. La recomendación queda en el chat, sin documentos adjuntos.
 
 La carpeta skills contiene la versión principal. La copia compartida está
 en C:\Users\vicen\.agents\skills. El índice identifica ambas rutas en una

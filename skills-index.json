@@ -65,25 +65,25 @@
       "entorno": "multientorno",
       "ruta": "skills/analizar-transcripciones/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/analizar-transcripciones/SKILL.md",
-      "objetivo": "Cruzar transcripciones entre sí y con el catálogo para recomendar qué crear o complementar.",
+      "objetivo": "Cruzar transcripciones y recomendar en el chat una sola solución útil, dando prioridad a las skills existentes.",
       "capacidades": [
         "Extraer procedimientos con evidencia",
         "Unificar tareas equivalentes",
         "Consultar find-skills y mostrar alternativas autorizadas sin instalar nada",
         "Comparar capacidades con las skills existentes",
         "Explicar cómo aplicar cada método y qué falta",
-        "Presentar propuestas en el chat sin alterar la biblioteca",
-        "Guiar una decisión a la vez con opciones breves y esperar la elección del usuario",
-        "Usar crear-skill para preparar, revisar o evaluar la propuesta que el usuario elija"
+        "Agrupar tareas relacionadas y evitar skills innecesarias",
+        "Explicar en pocas líneas qué reutilizar, mejorar o crear, sin documentos adjuntos",
+        "Usar crear-skill con una aceptación clara de la propuesta y detenerse ante un rechazo"
       ],
       "entradas": [
         "Una o varias transcripciones",
         "skills-index.json y las skills candidatas"
       ],
       "salidas": [
-        "Informe en el chat con propuestas, coincidencias y dudas"
+        "Una recomendación breve en el chat o una explicación de por qué no hace falta cambiar nada"
       ],
-      "fuentes": []
+      "fuentes": ["Flujo de propuesta única y aprobación en lenguaje natural acordado el 18 de diciembre de 2026"]
     },
     {
       "id": "SK-005",
