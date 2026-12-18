@@ -1,0 +1,6 @@
+/transcripciones/*
+!/transcripciones/.gitkeep
+.env
+.env.*
+Thumbs.db
+.DS_Store

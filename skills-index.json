@@ -1,0 +1,93 @@
+{
+  "skills": [
+    {
+      "id": "SK-001",
+      "nombre": "ver-video",
+      "ubicacion": "externa",
+      "entorno": "Claude",
+      "ruta": "C:/Users/vicen/.claude/skills/ver-video/SKILL.md",
+      "objetivo": "Obtener evidencia de un video para responder preguntas sobre su contenido.",
+      "capacidades": [
+        "Extraer subtítulos o transcribir audio",
+        "Localizar momentos por marca de tiempo",
+        "Contrastar lo que se dice con fotogramas"
+      ],
+      "entradas": [
+        "URL o archivo de video",
+        "Pregunta opcional"
+      ],
+      "salidas": [
+        "Informe con evidencia temporal o transcripción y fotogramas"
+      ],
+      "fuentes": []
+    },
+    {
+      "id": "SK-002",
+      "nombre": "crear-skill",
+      "ubicacion": "externa",
+      "entorno": "Claude",
+      "ruta": "C:/Users/vicen/.claude/skills/crear-skill/SKILL.md",
+      "objetivo": "Convertir fuentes en una skill reutilizable para Claude Code.",
+      "capacidades": [
+        "Extraer pasos, decisiones y criterios con sus fuentes",
+        "Identificar vacíos y contradicciones",
+        "Diseñar o actualizar una skill",
+        "Verificar fidelidad y preparar la instalación"
+      ],
+      "entradas": [
+        "Fuentes o ficha de un método",
+        "Objetivo del usuario"
+      ],
+      "salidas": [
+        "Ficha de conocimiento",
+        "Skill de Claude Code"
+      ],
+      "fuentes": []
+    },
+    {
+      "id": "SK-003",
+      "nombre": "skill-creator",
+      "ubicacion": "externa",
+      "entorno": "Claude",
+      "ruta": "C:/Users/vicen/.claude/skills/skill-creator/SKILL.md",
+      "objetivo": "Diseñar, probar y perfeccionar skills.",
+      "capacidades": [
+        "Crear borradores de skills",
+        "Comparar versiones con ejemplos de prueba",
+        "Evaluar resultados y mejorar la activación"
+      ],
+      "entradas": [
+        "Requisitos o skill existente",
+        "Casos de uso"
+      ],
+      "salidas": [
+        "Skill nueva o revisada",
+        "Resultados de evaluación"
+      ],
+      "fuentes": []
+    },
+    {
+      "id": "SK-004",
+      "nombre": "analizar-transcripciones",
+      "ubicacion": "local",
+      "entorno": "Hermes",
+      "ruta": "skills/analizar-transcripciones/SKILL.md",
+      "objetivo": "Cruzar transcripciones entre sí y con el catálogo para recomendar qué crear o complementar.",
+      "capacidades": [
+        "Extraer procedimientos con evidencia",
+        "Unificar tareas equivalentes",
+        "Comparar capacidades con las skills existentes",
+        "Explicar cómo aplicar cada método y qué falta",
+        "Presentar propuestas en el chat sin alterar la biblioteca"
+      ],
+      "entradas": [
+        "Una o varias transcripciones",
+        "skills-index.json y las skills candidatas"
+      ],
+      "salidas": [
+        "Informe en el chat con propuestas, coincidencias y dudas"
+      ],
+      "fuentes": []
+    }
+  ]
+}

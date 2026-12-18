@@ -1,0 +1,39 @@
+Cómo usar la biblioteca
+
+1. Deja una o varias transcripciones de texto en la carpeta transcripciones.
+   Usa nombres que reconozcas, por ejemplo ventas-01.txt y ventas-02.srt.
+2. Copia este mensaje en el chat de Hermes con acceso a tus archivos locales.
+
+Lee C:\Users\vicen\Documents\biblioteca-conocimiento\skills\analizar-transcripciones\SKILL.md y sigue sus instrucciones. Cruza los archivos de la carpeta transcripciones con skills-index.json. Dime aquí qué skills conviene crear, cuáles complementar y qué enseñanzas ya tengo cubiertas. No cambies archivos.
+
+3. Revisa el informe. Elige qué propuesta quieres desarrollar. Por ejemplo,
+   «Desarrolla aquí el borrador de la mejora C1». El análisis termina en el chat.
+
+Si ya tienes el texto en el chat, puedes sustituir «los archivos de la carpeta
+transcripciones» por «las transcripciones que pego a continuación». También
+puedes indicar nombres concretos o una subcarpeta para trabajar por lotes.
+
+Qué contiene la carpeta
+
+- skills/ guarda los procedimientos propios de la biblioteca.
+- skills-index.json es el único catálogo. Incluye las tres skills de Claude
+  que compartiste como referencias externas. Sus archivos permanecen en Claude.
+  La entrada de analizar-transcripciones apunta a la copia de esta biblioteca.
+- transcripciones/ guarda los textos de trabajo. Git los excluye para que el
+  contenido original quede fuera del historial. Conserva tus propios respaldos.
+
+Cómo acumular mejoras
+
+Cuando apruebes guardar un cambio, actualiza la skill y su entrada en el índice
+en el mismo commit de Git. Mantén el mismo id al mejorar una skill. Indica qué
+fuente aportó el cambio y en qué minuto o sección. No dupliques lo que ya existe.
+El índice contiene capacidades reales, nunca propuestas pendientes.
+
+Git conserva el historial local de esta carpeta. En una terminal aquí, usa
+git log --oneline para ver los cambios y git show para revisar el último.
+No hay publicación automática. Los archivos externos de Claude quedan fuera
+de este historial. Para adaptar uno, guarda la versión de Hermes en skills/
+solo cuando lo decidas y actualiza la entrada correspondiente.
+
+La skill se puede leer desde la ruta del mensaje de arriba. No requiere crear
+un perfil. Para activarla como comando de Hermes haría falta instalarla allí.
