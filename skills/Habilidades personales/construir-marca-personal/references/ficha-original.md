@@ -41,3 +41,13 @@ Reglas: definir el resultado deseado y las asociaciones, medir conversión, usar
 - Cómo construir la lista de plantillas y hojas que el autor descarga (no se ven).
 - Cómo medir una marca antes de tener audiencia (solo menciona preguntar a conocidos).
 - Herramientas concretas para medir y programar (solo se mencionan dos para YouTube, sin comprobar).
+
+## Ampliación 2026-12-18 · charla de marca y contenido (youtube.com/watch?v=Jmkq5RLjm0U)
+| Cap. | Tema | Minuto | Dónde está |
+|---|---|---|---|
+| 1–2 | Beneficios y definición de marca como emparejamiento | 0:00 / 3:04 | detalle-7 §1–2 |
+| 3–4 | Por qué da dinero y pasos tácticos | 11:12 / 14:11 | detalle-7 §3 |
+| 5 | Crecer y cuidar la marca (ramo, mal emparejamiento) | 20:58 | detalle-7 §4 |
+| 6 | Medición: influencia, dirección y alcance | 28:25 | detalle-7 §5 |
+| 7 | Riesgo y apuesta | 33:04 | detalle-7 §6 |
+Los caps. 8–22 y 24 (contenido) están en `agente-de-contenido-educativo`; el cap. 23 (monetización), en `estructurar-acuerdos-de-monetizacion`.

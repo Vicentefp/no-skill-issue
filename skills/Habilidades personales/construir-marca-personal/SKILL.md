@@ -67,6 +67,8 @@ Fase y diagnóstico → entregable listo para usar → métrica y cuándo revisa
 - `references/fuentes.md` y `references/ficha-original.md`: procedencia, cobertura por capítulo y huecos.
 - `references/detalle-1-marca-posicionamiento.md` · `detalle-2-historia-y-temas.md` · `detalle-3-medio-plataforma-cadencia.md` · `detalle-4-narrativa-comunidad-escala.md` · `detalle-5-equipo.md` · `detalle-6-monetizacion.md`.
 - Para la oferta, precio y embudos de venta usa `vender-ofertas-alto-valor`. Para aprender del mercado con agentes de IA usa `investigar-mercado-con-ia`.
+- `references/detalle-7-emparejamiento-y-medicion.md`: ampliación sobre la marca como emparejamiento, precio y medición (influencia, dirección y alcance).
+- Para producir contenido: `agente-de-contenido-educativo`. Para acuerdos con audiencia: `estructurar-acuerdos-de-monetizacion`. Para mejorar el modelo y los números: `mejorar-modelo-de-negocio`.
 - `references/ampliaciones.md`: aportes nuevos que se suman a esta skill.
 
 ## Ampliar esta skill con información nueva

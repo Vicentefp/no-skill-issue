@@ -9,3 +9,6 @@
 - Las cifras (1,5x de retorno, gasto en contenido orgánico, tasas de pérdida de empleados, rangos de precio, seguidores, inscritos), los nombres de herramientas y las afirmaciones sobre plataformas (febrero de 2025) cambian; verifícalas.
 - Fuera de la skill, por ser promoción o anécdota sin procedimiento: las invitaciones al boletín y a la firma del autor, la solicitud de alianzas, las anécdotas sobre su moto y su vida personal, y los ejemplos de marcas externas usados como ilustración (se citan solo si explican una regla).
 - No es asesoría legal ni laboral.
+
+## Ampliación 2026-12-18
+- Charla de marca y contenido (youtube.com/watch?v=Jmkq5RLjm0U), caps. 1–7. Se omiten nombres y debates políticos de los ejemplos; se conserva el principio. Cifras del autor, sin verificar.
