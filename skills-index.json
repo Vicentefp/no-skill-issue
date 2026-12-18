@@ -23,7 +23,9 @@
         "Respuesta en el chat con evidencia temporal y límites de la revisión",
         "Procedimientos y vacíos para analizar-transcripciones cuando se solicite"
       ],
-      "fuentes": ["Modo inteligente aprobado por el usuario el 18 de diciembre de 2026"]
+      "fuentes": [
+        "Modo inteligente aprobado por el usuario el 18 de diciembre de 2026"
+      ]
     },
     {
       "id": "SK-002",
@@ -33,8 +35,12 @@
       "ruta": "skills/Analizar y crear habilidades/crear-skill/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-skill/SKILL.md",
       "objetivo": "Crear, mejorar, evaluar y empaquetar skills, con una sola entrada por skill y dos copias verificadas.",
-      "nombres_anteriores": ["skill-creator"],
-      "ids_integrados": ["SK-003"],
+      "nombres_anteriores": [
+        "skill-creator"
+      ],
+      "ids_integrados": [
+        "SK-003"
+      ],
       "capacidades": [
         "Extraer pasos, decisiones y criterios con sus fuentes",
         "Identificar vacíos y contradicciones",
@@ -85,7 +91,9 @@
       "salidas": [
         "Una recomendación breve en el chat o una explicación de por qué no hace falta cambiar nada"
       ],
-      "fuentes": ["Flujo de propuesta única y aprobación en lenguaje natural acordado el 18 de diciembre de 2026"]
+      "fuentes": [
+        "Flujo de propuesta única y aprobación en lenguaje natural acordado el 18 de diciembre de 2026"
+      ]
     },
     {
       "id": "SK-005",
@@ -101,9 +109,69 @@
         "Revisar procedencia, licencia, dependencias y permisos",
         "Recomendar reutilizar, complementar, adaptar o crear sin instalar automáticamente"
       ],
-      "entradas": ["Tarea o capacidad deseada", "Catálogo y skills disponibles"],
-      "salidas": ["Recomendación en el chat con coincidencias, diferencias y fuentes"],
-      "fuentes": ["Versión local original de find-skills, conservada en Git en 185f134"]
+      "entradas": [
+        "Tarea o capacidad deseada",
+        "Catálogo y skills disponibles"
+      ],
+      "salidas": [
+        "Recomendación en el chat con coincidencias, diferencias y fuentes"
+      ],
+      "fuentes": [
+        "Versión local original de find-skills, conservada en Git en 185f134"
+      ]
+    },
+    {
+      "id": "SK-006",
+      "nombre": "crecimiento-negocio-ticket-alto",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/crecimiento-negocio-ticket-alto/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/crecimiento-negocio-ticket-alto/SKILL.md",
+      "objetivo": "Diagnosticar el cuello de botella de crecimiento de un negocio de ticket alto y producir el entregable de esa etapa.",
+      "capacidades": [
+        "Investigación de mercado y documentos de contexto para IA",
+        "Oferta, niveles, precio, garantía y bonos",
+        "Tráfico orgánico y anuncios por nivel de conciencia",
+        "Embudos VSSL, webinar, comunidad gratuita y mensajes directos",
+        "Asistencia a llamadas, CRM, UTM y métricas",
+        "Prospección saliente"
+      ],
+      "entradas": [
+        "Descripción del negocio y su oferta",
+        "Cifras de leads, reservas y ventas si existen"
+      ],
+      "salidas": [
+        "Diagnóstico y entregable de la etapa (oferta, guion, plan de anuncios, estructura de embudo, panel de métricas)"
+      ],
+      "fuentes": [
+        "Curso en video «growth operating A to Z», transcripción capturada el 2026-12-18"
+      ]
+    },
+    {
+      "id": "SK-007",
+      "nombre": "marketing-engineer-growth-os",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/marketing-engineer-growth-os/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/marketing-engineer-growth-os/SKILL.md",
+      "objetivo": "Montar un sistema de marketing con agentes de IA que aprende de las señales reales del negocio.",
+      "capacidades": [
+        "Estructura de memoria de marketing (Growth OS)",
+        "Memo semanal con evidencia",
+        "Fichas de trabajo y entrenamiento de agentes",
+        "Seis sistemas: verdad del cliente, contenido, señales de prospección, pruebas creativas, visibilidad en IA, cabina",
+        "Plan de 30 días y vías de monetización"
+      ],
+      "entradas": [
+        "Descripción del negocio y cliente ideal",
+        "Notas reales de llamadas, tickets, bajas o CRM"
+      ],
+      "salidas": [
+        "Estructura de carpetas, primer memo con evidencia, ficha de agente, prueba propuesta con métrica"
+      ],
+      "fuentes": [
+        "Episodio en video sobre marketing engineer, transcripción capturada el 2026-12-18"
+      ]
     }
   ]
 }
