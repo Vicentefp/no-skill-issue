@@ -172,6 +172,34 @@
       "fuentes": [
         "Episodio en video sobre marketing engineer, transcripción capturada el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-008",
+      "nombre": "agente-soporte-email-fullstack",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agente-soporte-email-fullstack/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-soporte-email-fullstack/SKILL.md",
+      "objetivo": "Construir y desplegar de punta a punta un agente de soporte por correo con IA, deteniéndose solo para cuentas, claves, pagos y consentimientos.",
+      "capacidades": [
+        "Proyecto FastAPI y acceso a Gmail API",
+        "Poller y base en Supabase con migraciones",
+        "Guardas anti-bucle y respuesta automática",
+        "Canalización de IA con clasificador, agente, reglas y decisión",
+        "Evals con conjunto dorado",
+        "Servidor con SSH, cortafuegos y Docker",
+        "Panel React de administración"
+      ],
+      "entradas": [
+        "Negocio y tipos de consulta de soporte",
+        "Cuentas y claves que aporta el usuario"
+      ],
+      "salidas": [
+        "Proyecto funcionando y desplegado con comprobación por fase"
+      ],
+      "fuentes": [
+        "Curso en video AI engineering full stack, transcripción capturada el 2026-12-18"
+      ]
     }
   ]
 }
