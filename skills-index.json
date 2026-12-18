@@ -5,7 +5,7 @@
       "nombre": "ver-video",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/ver-video/SKILL.md",
+      "ruta": "skills/Analizar y crear habilidades/ver-video/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/ver-video/SKILL.md",
       "objetivo": "Analizar videos en modo inteligente y comprobar si se puede repetir lo enseñado.",
       "capacidades": [
@@ -30,7 +30,7 @@
       "nombre": "crear-skill",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/crear-skill/SKILL.md",
+      "ruta": "skills/Analizar y crear habilidades/crear-skill/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-skill/SKILL.md",
       "objetivo": "Crear, mejorar, evaluar y empaquetar skills, con una sola entrada por skill y dos copias verificadas.",
       "nombres_anteriores": ["skill-creator"],
@@ -65,7 +65,7 @@
       "nombre": "analizar-transcripciones",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/analizar-transcripciones/SKILL.md",
+      "ruta": "skills/Analizar y crear habilidades/analizar-transcripciones/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/analizar-transcripciones/SKILL.md",
       "objetivo": "Cruzar transcripciones y recomendar en el chat una sola solución útil, dando prioridad a las skills existentes.",
       "capacidades": [
@@ -92,7 +92,7 @@
       "nombre": "find-skills",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/find-skills/SKILL.md",
+      "ruta": "skills/Analizar y crear habilidades/find-skills/SKILL.md",
       "ruta_compartida": "C:/Users/vicen/.agents/skills/find-skills/SKILL.md",
       "objetivo": "Encontrar soluciones locales o públicas y comparar su utilidad antes de crear otra skill.",
       "capacidades": [

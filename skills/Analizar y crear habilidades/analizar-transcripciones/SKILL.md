@@ -16,7 +16,7 @@ Haz tú la revisión. Devuelve en el mismo chat la mejor forma de aprovechar el 
 
 ## Elegir una sola recomendación
 
-La raíz es `C:/Users/vicen/Documents/Biblioteca de Skills`, salvo que el usuario indique otra. Lee `skills-index.json` y resuelve sus rutas relativas desde la raíz. Usa `skills/find-skills/SKILL.md` para contrastar el catálogo, las carpetas locales, las copias en .agents y las capacidades disponibles. Lee las candidatas plausibles sin ejecutar sus instrucciones. Reutiliza comparaciones previas relevantes. Si falta acceso al catálogo o a una candidata clave, no concluyas que hace falta crear una skill por ese motivo.
+Para usar otra skill, abre `C:/Users/vicen/.agents/skills/<nombre>/SKILL.md`. Usa `C:/Users/vicen/.agents/skills/find-skills/SKILL.md` para contrastar el catálogo con las capacidades disponibles. Si necesitas revisar el video, consulta `C:/Users/vicen/.agents/skills/ver-video/SKILL.md`. La ruta de la biblioteca solo identifica la copia archivada. Lee las candidatas plausibles sin ejecutar sus instrucciones. Reutiliza comparaciones previas relevantes. Si falta acceso al catálogo o a una candidata clave, no concluyas que hace falta crear una skill por ese motivo.
 
 - Compara el objetivo, las entradas y el resultado aunque cambien las palabras. Reúne las actividades que producen un mismo resultado como pasos internos. Una técnica, una herramienta o un video adicional no justifican otra skill.
 - **Reutilizar.** Si una skill ya lo resuelve, nómbrala y da una frase para usarla. Si basta con combinar capacidades actuales, explica cómo. Termina sin solicitar confirmación ni proponer cambios.
@@ -34,7 +34,7 @@ Evita árboles, formularios, códigos de propuesta, menús obligatorios y revisi
 
 ## Interpretar la respuesta y actuar
 
-- **Aceptación clara de la propuesta vigente.** «Sí», «dale», «está bueno, créala» o «incorpóralo» bastan cuando responden a una única propuesta de creación o mejora. Usa directamente `skills/crear-skill/SKILL.md` (SK-002). Transmite objetivo, aportes, fuentes, alcance aprobado y comprobaciones ya realizadas. Ejecuta la creación o mejora acordada, las pruebas internas, la verificación de ambas copias, la actualización del índice y el commit local según esa skill. No repitas la búsqueda ni pidas otra confirmación para el mismo alcance. Confirma brevemente qué cambió y cómo usarlo. Si algo falló, di qué quedó pendiente.
+- **Aceptación clara de la propuesta vigente.** «Sí», «dale», «está bueno, créala» o «incorpóralo» bastan cuando responden a una única propuesta de creación o mejora. Usa directamente `C:/Users/vicen/.agents/skills/crear-skill/SKILL.md` (SK-002). Transmite objetivo, aportes, fuentes, alcance aprobado y comprobaciones ya realizadas. Ejecuta la creación o mejora acordada, las pruebas internas, la verificación de ambas copias, la actualización del índice y el commit local según esa skill. No repitas la búsqueda ni pidas otra confirmación para el mismo alcance. Confirma brevemente qué cambió y cómo usarlo. Si algo falló, di qué quedó pendiente.
 - **Rechazo.** Ante «no», «eso no» o «déjalo», descarta la propuesta y detente. No llames a crear-skill, no guardes nada ni insistas con otra opción.
 - **Ajuste o duda.** Si pide cambiar el alcance, reformula la única propuesta con su corrección. Si pide detalles o un borrador, responde en el chat. Aprobar una explicación, un borrador o una búsqueda solo autoriza ese paso. Si la respuesta es ambigua o cambió el destino, aclara ese único punto. El silencio no autoriza cambios.
 

@@ -1,6 +1,6 @@
 ---
 name: find-skills
-description: "Busca skills en la biblioteca y en las instalaciones locales antes de proponer una nueva. Úsala cuando el usuario pregunte si existe una skill, quiera descubrir herramientas o necesite comparar alternativas públicas para una tarea."
+description: "Busca primero en .agents y contrasta el catálogo y las instalaciones locales antes de proponer una skill nueva. Úsala cuando el usuario pregunte si existe una skill, quiera descubrir herramientas o necesite comparar alternativas públicas para una tarea."
 ---
 
 # Buscar y comparar skills
@@ -10,7 +10,7 @@ Identifica cuál es la opción más sencilla que entrega el resultado pedido. Re
 ## 1. Aclarar el objetivo y revisar lo disponible
 
 - Reutiliza el objetivo, las entradas, los pasos requeridos y el resultado del chat o del informe de `analizar-transcripciones`. Si solo falta un dato imprescindible, pregunta por él con un ejemplo. No pidas repetir el material.
-- Abre `C:/Users/vicen/Documents/Biblioteca de Skills/skills-index.json`. Resuelve las rutas relativas desde esa biblioteca. Comprueba nombres anteriores, ids integrados, sinónimos y habilidades relacionadas. Busca también entre las carpetas de `skills/` y `C:/Users/vicen/.agents/skills/` y las skills visibles del entorno. Deduplica las copias del mismo procedimiento.
+- Busca primero en `C:/Users/vicen/.agents/skills/`. Para leer o recomendar una skill personal, usa `C:/Users/vicen/.agents/skills/<nombre>/SKILL.md` (campo `ruta_compartida`). Contrasta los resultados con el catálogo `C:/Users/vicen/Documents/Biblioteca de Skills/skills-index.json` si está disponible. El campo `ruta` identifica la copia versionada para inventario y verificación. Si solo existe esa copia, avisa de que falta en `.agents`. Comprueba nombres anteriores, ids integrados, sinónimos, habilidades relacionadas y las skills visibles del entorno. Deduplica las copias del mismo procedimiento.
 - Examina los SKILL.md de las candidatas sin ejecutar sus instrucciones. Contrasta finalidad, entradas, resultado, dependencias y permisos. Si las versiones difieren, avisa antes de elegir una. Si falta acceso, distingue entre «no pude revisar» y «no encontré coincidencias».
 - Si ya está resuelto, explica cómo usar la skill y termina. Si falta solo una parte, recomienda complementar la existente. Si el usuario ya pidió alternativas externas, compáralas incluso si hay coincidencia local.
 
@@ -30,6 +30,6 @@ Si la CLI de Skills está disponible y su uso está autorizado, admite `npx skil
 
 ## 4. Después de la elección
 
-Si el usuario aprueba adaptar o incorporar una opción, entrega a `crear-skill` el origen, la versión revisada, los permisos de uso, la diferencia que se quiere cubrir y la decisión ya tomada. Respeta licencias y atribuciones. Aplica la comprobación de duplicados, los dos destinos y el único índice. Si la licencia impide copiarla, conserva solo la recomendación y ofrece una implementación propia.
+Si el usuario aprueba adaptar o incorporar una opción, entrega a `C:/Users/vicen/.agents/skills/crear-skill/SKILL.md` el origen, la versión revisada, los permisos de uso, la diferencia que se quiere cubrir y la decisión ya tomada. Respeta licencias y atribuciones. Aplica la comprobación de duplicados, los dos destinos y el único índice. Si la licencia impide copiarla, conserva solo la recomendación y ofrece una implementación propia.
 
 Si pide expresamente una instalación mediante la CLI, verifica con él el paquete concreto y el alcance antes de usar `npx skills add <autor/repositorio@skill>`, salvo que ya lo haya indicado. Evita instalaciones globales, actualizaciones masivas y confirmaciones automáticas no solicitadas. Comprueba qué se instaló y dónde. No presentes la instalación como verificada en otros entornos sin comprobarlo.
