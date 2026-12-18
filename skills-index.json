@@ -453,6 +453,35 @@
       "fuentes": [
         "Video del equipo de ventas de 100 millones (caps. 11-13 y 19-25), video de 12 reglas y charla de marca y contenido, capturados el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-017",
+      "nombre": "agente-de-contenido-educativo",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agente-de-contenido-educativo/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-de-contenido-educativo/SKILL.md",
+      "objetivo": "Producir contenido educativo que atraiga al cliente ideal: tema estrecho, título claro, introducción con prueba-promesa-plan, influencia SPCL y medición con métricas pareadas.",
+      "capacidades": [
+        "Elegir educación frente a entretenimiento y un solo cliente ideal",
+        "Título claro e introducción con prueba, promesa y plan",
+        "Cuerpo con pasos e historias y pre-investigación",
+        "Revisión de influencia: estatus, poder, credibilidad y semejanza",
+        "Largos para convertir y cortos para reconocimiento",
+        "Métricas pareadas y decisiones por calidad de audiencia",
+        "Límites autorizados y publicación con permiso",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Objetivo, cliente ideal, plataformas y permisos",
+        "Pruebas y casos verificables"
+      ],
+      "salidas": [
+        "Ficha y borrador de pieza, plan de medición y diario de lecciones"
+      ],
+      "fuentes": [
+        "Charla de marca y contenido (caps. 8-18, 20-22 y 24), capturada el 2026-12-18"
+      ]
     }
   ]
 }
