@@ -482,6 +482,34 @@
       "fuentes": [
         "Charla de marca y contenido (caps. 8-18, 20-22 y 24), capturada el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-018",
+      "nombre": "estructurar-acuerdos-de-monetizacion",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/estructurar-acuerdos-de-monetizacion/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/estructurar-acuerdos-de-monetizacion/SKILL.md",
+      "objetivo": "Elegir y redactar la estructura de un acuerdo para monetizar una audiencia o asociarse con quien la tiene: afiliados, patrocinio, sociedad con capital o marca propia, con escenarios y hoja de términos.",
+      "capacidades": [
+        "Cuatro formas de monetizar y su continuo de riesgo y valor",
+        "Reglas de decisión para elegir una estructura",
+        "Calculadora de escenarios de caja y valor de salida",
+        "Hoja de términos con las seis preguntas y capital por adelanto, rendimiento y consolidación",
+        "Whitelisting, marca propia blanca o a medida",
+        "Límites autorizados y revisión con profesional",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Rol y audiencia del usuario o aliado",
+        "Producto o empresa, oferta actual, caja y riesgo tolerado"
+      ],
+      "salidas": [
+        "Estructura elegida, escenarios con supuestos y hoja de términos borrador"
+      ],
+      "fuentes": [
+        "Charla de marca y contenido (cap. 23), capturada el 2026-12-18"
+      ]
     }
   ]
 }
