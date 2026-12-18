@@ -1,6 +1,6 @@
 ---
-name: agente-soporte-email-fullstack
-description: "Construye y despliega de punta a punta un agente de soporte por correo con IA: Gmail API con FastAPI, base en Supabase, clasificador y agente con Pydantic AI, guardarraíles, evals, servidor con Docker y panel React de administración, según el curso «AI engineering full stack» de Datalumina. La skill ejecuta el trabajo (código, pruebas, despliegue) y se detiene solo para lo que debe hacer el usuario: cuentas, claves, tarjeta y consentimientos. Úsala cuando el usuario diga «automatiza el soporte por email con IA», «construye un agente que responda correos», «hazme el proyecto del curso», «despliega esto en un VPS con Docker», «agrega evals a mi agente» o «panel para editar la base de conocimiento»."
+name: agente-ia-soporte-email
+description: "Construye y publica un agente de IA que responde los correos de soporte de un negocio: lee Gmail, clasifica cada consulta, responde lo seguro y pasa a una persona lo dudoso, con base de datos, pruebas automáticas, servidor y panel de administración. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, pagar el servidor y dar permisos. Úsala cuando el usuario diga «automatiza el soporte por email con IA», «quiero que la IA responda mis correos», «construye un agente de atención al cliente», «despliega esto en un servidor», «agrega pruebas a mi agente» o «panel para editar las respuestas»."
 ---
 
 # Agente de soporte por correo con IA (de punta a punta)

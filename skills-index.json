@@ -122,12 +122,12 @@
     },
     {
       "id": "SK-006",
-      "nombre": "crecimiento-negocio-ticket-alto",
+      "nombre": "vender-servicios-premium",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/crecimiento-negocio-ticket-alto/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/crecimiento-negocio-ticket-alto/SKILL.md",
-      "objetivo": "Diagnosticar el cuello de botella de crecimiento de un negocio de ticket alto y producir el entregable de esa etapa.",
+      "ruta": "skills/Habilidades personales/vender-servicios-premium/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/vender-servicios-premium/SKILL.md",
+      "objetivo": "Diagnosticar el cuello de botella de ventas de un negocio de alto valor y producir el entregable de esa etapa.",
       "capacidades": [
         "Investigación de mercado y documentos de contexto para IA",
         "Oferta, niveles, precio, garantía y bonos",
@@ -152,15 +152,18 @@
       "fuentes": [
         "Curso en video «growth operating A to Z», transcripción capturada el 2026-12-18",
         "Curso largo de info operating (6 h 34 min), transcripción capturada el 2026-12-18"
+      ],
+      "nombres_anteriores": [
+        "crecimiento-negocio-ticket-alto"
       ]
     },
     {
       "id": "SK-007",
-      "nombre": "marketing-engineer-growth-os",
+      "nombre": "investigar-mercado-con-ia",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/marketing-engineer-growth-os/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/marketing-engineer-growth-os/SKILL.md",
+      "ruta": "skills/Habilidades personales/investigar-mercado-con-ia/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/investigar-mercado-con-ia/SKILL.md",
       "objetivo": "Montar un sistema de marketing con agentes de IA que aprende de las señales reales del negocio.",
       "capacidades": [
         "Estructura de memoria de marketing (Growth OS)",
@@ -178,15 +181,18 @@
       ],
       "fuentes": [
         "Episodio en video sobre marketing engineer, transcripción capturada el 2026-12-18"
+      ],
+      "nombres_anteriores": [
+        "marketing-engineer-growth-os"
       ]
     },
     {
       "id": "SK-008",
-      "nombre": "agente-soporte-email-fullstack",
+      "nombre": "agente-ia-soporte-email",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/agente-soporte-email-fullstack/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-soporte-email-fullstack/SKILL.md",
+      "ruta": "skills/Habilidades personales/agente-ia-soporte-email/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-ia-soporte-email/SKILL.md",
       "objetivo": "Construir y desplegar de punta a punta un agente de soporte por correo con IA, deteniéndose solo para cuentas, claves, pagos y consentimientos.",
       "capacidades": [
         "Proyecto FastAPI y acceso a Gmail API",
@@ -206,15 +212,18 @@
       ],
       "fuentes": [
         "Curso en video AI engineering full stack, transcripción capturada el 2026-12-18"
+      ],
+      "nombres_anteriores": [
+        "agente-soporte-email-fullstack"
       ]
     },
     {
       "id": "SK-009",
-      "nombre": "app-web-ia-firebase-stripe",
+      "nombre": "crear-app-web-con-cobros",
       "ubicacion": "local",
       "entorno": "multientorno",
-      "ruta": "skills/Habilidades personales/app-web-ia-firebase-stripe/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/app-web-ia-firebase-stripe/SKILL.md",
+      "ruta": "skills/Habilidades personales/crear-app-web-con-cobros/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-app-web-con-cobros/SKILL.md",
       "objetivo": "Llevar una app web con valor basado en IA hasta estar en línea y cobrando, deteniéndose solo para cuentas, claves, facturación y tarjeta.",
       "capacidades": [
         "Valor y pantallas en un constructor de IA",
@@ -234,6 +243,9 @@
       ],
       "fuentes": [
         "Curso en video How To Build a Real App with AI in 6 hours, capturado el 2026-12-18"
+      ],
+      "nombres_anteriores": [
+        "app-web-ia-firebase-stripe"
       ]
     }
   ]

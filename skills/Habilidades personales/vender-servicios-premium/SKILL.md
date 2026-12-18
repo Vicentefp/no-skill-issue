@@ -1,6 +1,6 @@
 ---
-name: crecimiento-negocio-ticket-alto
-description: "Guía de crecimiento para cualquier negocio que vende un servicio, programa o producto de ticket alto (consultoría, formación, agencia, servicios profesionales), basada en el curso «growth operating A to Z». Diagnostica en qué etapa está el problema y entrega el resultado de esa etapa: investigación de mercado, oferta y precio, tráfico y anuncios, embudos (VSSL, webinar, comunidad gratuita, mensajes directos), conversión a llamada, medición y prospección saliente. Úsala cuando el usuario diga «cómo consigo más clientes», «mi oferta no vende», «arma un embudo», «guion de webinar o VSSL», «cuánto cobrar», «por qué no llegan a la llamada», «qué métricas miro», «anuncios para captar leads», aunque no mencione el curso."
+name: vender-servicios-premium
+description: "Ayuda a conseguir más clientes y vender más caro un servicio, programa o producto de alto valor (consultoría, formación, agencia, servicios profesionales). Detecta en qué etapa está el problema y entrega lo que falta: investigación de mercado, oferta y precio, anuncios, embudos (video de ventas, webinar, comunidad gratuita, mensajes directos), llamadas de venta, métricas y prospección. Úsala cuando el usuario diga «cómo consigo más clientes», «mi oferta no vende», «cuánto cobrar», «arma un embudo», «guion de webinar o de video de ventas», «por qué no reservan la llamada», «qué métricas miro» o «anuncios para captar clientes», aunque no mencione el curso."
 ---
 
 # Crecimiento para negocios de ticket alto

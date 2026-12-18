@@ -1,6 +1,6 @@
 ---
-name: marketing-engineer-growth-os
-description: "Monta el sistema de marketing con agentes de IA que aprende cada semana («Growth OS» del rol marketing engineer): carpetas de memoria de marketing, fichas de trabajo para agentes, memo semanal «qué nos dice el mercado», motores de contenido del fundador, señales de prospección, pruebas creativas, visibilidad en búsqueda con IA y cabina semanal, más el plan de 30 días. Úsala cuando el usuario diga «arma un growth OS», «quiero agentes de marketing», «convierte mis llamadas de venta o tickets en una prueba de marketing», «define el trabajo de un agente», «sé marketing engineer», «cómo uso IA para crecer sin un equipo grande», aunque no use esos nombres."
+name: investigar-mercado-con-ia
+description: "Monta un sistema semanal de marketing con agentes de IA que aprende de lo que dicen tus clientes reales: ordena notas de llamadas, tickets y bajas, genera un informe «qué nos dice el mercado» con citas, define el trabajo de cada agente y propone una prueba de marketing a la vez, con plan de 30 días. Úsala cuando el usuario diga «qué quiere mi mercado», «convierte mis llamadas de venta o tickets en una prueba de marketing», «quiero agentes de IA de marketing», «define el trabajo de un agente», «cómo uso IA para crecer sin un equipo grande» o «arma un sistema de marketing con IA», aunque no use esos nombres."
 ---
 
 # Marketing engineer: Growth OS con agentes

@@ -1,6 +1,6 @@
 ---
-name: app-web-ia-firebase-stripe
-description: "Lleva una idea de aplicación web con valor basado en IA hasta estar en línea y cobrando: valor y pantallas en un constructor de IA, paso a un editor local con GitHub, esquema de datos, registro de usuarios con Firebase, base de datos, funciones en la nube, cobro con Stripe y salida en vivo, según el curso «How to build a real app with AI in 6 hours». La skill ejecuta el trabajo (código, pruebas, scripts) y se detiene solo para lo que debe hacer el usuario: cuentas, claves, facturación y tarjeta. Úsala cuando el usuario diga «hazme una app con IA y suscripciones», «quiero lanzar un SaaS», «conecta Firebase y Stripe», «arma el registro y la base de datos», «cómo fijo precios por créditos», «prepara mi app para producción» o «vibe coding de una app completa»."
+name: crear-app-web-con-cobros
+description: "Lleva una idea de aplicación web con IA hasta estar en línea y cobrando suscripciones: primero el producto con datos de ejemplo, luego registro de usuarios, base de datos, funciones en el servidor, pagos con tarjeta y lanzamiento. Hace el trabajo técnico por ti y se detiene solo para lo que debes hacer tú: crear cuentas, poner claves, activar la facturación y pagar con tu tarjeta. Úsala cuando el usuario diga «hazme una app con IA y suscripciones», «quiero lanzar mi propio SaaS», «cómo cobro con Stripe», «arma el registro y la base de datos», «cómo fijo precios por créditos», «prepara mi app para producción» o «no sé programar pero quiero una app», aunque no mencione el curso."
 ---
 
 # App web con IA, Firebase y Stripe (de punta a punta)
