@@ -78,7 +78,9 @@
         "Unificar tareas equivalentes",
         "Comparar capacidades con las skills existentes",
         "Explicar cómo aplicar cada método y qué falta",
-        "Presentar propuestas en el chat sin alterar la biblioteca"
+        "Presentar propuestas en el chat sin alterar la biblioteca",
+        "Guiar una decisión a la vez con opciones breves y esperar la elección del usuario",
+        "Proponer crear-skill o skill-creator cuando haga falta preparar o revisar una propuesta"
       ],
       "entradas": [
         "Una o varias transcripciones",

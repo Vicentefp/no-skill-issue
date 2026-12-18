@@ -1,11 +1,19 @@
 ---
 name: analizar-transcripciones
-description: "Cruza una o varias transcripciones con las skills existentes y recomienda en el chat cuáles crear o complementar. Úsala para extraer métodos de videos, unir enseñanzas repetidas y detectar pasos que faltan."
+description: "Cruza transcripciones con las skills existentes, propone en el chat cuáles crear o complementar y guía al usuario paso a paso. Úsala para extraer métodos de videos, unir enseñanzas repetidas y detectar pasos que faltan."
 ---
 
 # Analizar transcripciones
 
-Entrega el informe en el chat actual. Empieza por las mejoras a skills existentes y las nuevas propuestas. Termina al presentar el informe. No crees archivos, edites el catálogo, instales skills, ejecutes los métodos ni hagas commits durante este análisis. Si el usuario pide un borrador, escríbelo en el chat.
+Entrega el informe y guía al usuario en el mismo chat. El usuario decide qué propuesta seguir y qué cambios aprobar. Durante el análisis lee el material y recomienda. No crees archivos, edites el catálogo, instales skills, ejecutes los métodos ni hagas commits. Si el usuario solo pide el informe, termina ahí.
+
+## Cómo guiar cada decisión
+
+- Aprovecha lo que el usuario ya dijo y lo que puedes comprobar en las fuentes. No repitas preguntas ni pidas rutas o datos que ya tienes. Avanza con la parte del análisis que esté clara.
+- Cuando algo dependa de su criterio, explica en una frase qué toca decidir y por qué. Haz una sola pregunta por turno. Ofrece dos o tres opciones breves en lenguaje cotidiano, con el resultado de cada una. Recomienda una y explica el motivo. Si solo falta un dato, pídelo con un ejemplo corto.
+- Acepta una letra, un número, el nombre de la propuesta o una respuesta libre. Usa botones si están disponibles. Si hay muchas propuestas, destaca una y ofrece «ver otra» y «pausar». Mantén los identificadores estables durante la conversación.
+- Espera la respuesta antes de avanzar en esa decisión. Una recomendación, el silencio o una respuesta ambigua no son autorización. Si no está claro qué eligió, aclara únicamente ese punto. Si pide una pausa, indica dónde quedó y espera.
+- Respeta el alcance exacto de cada elección. Si el usuario ya pidió el siguiente paso de forma clara, hazlo sin pedirle que lo confirme otra vez. No resuelvas contradicciones por él ni des por aceptadas tus sugerencias.
 
 ## 1. Reunir el material
 
@@ -28,7 +36,7 @@ Usa estas etiquetas cuando cambie la procedencia de una afirmación.
 - **Fuente** con referencia, por ejemplo [F1 04:32] o [F2 §3]. La persona lo explicó.
 - **Inferencia** con las referencias que la sustentan. El orden o la relación se deduce.
 - **Sugerencia** para un aporte propio que complete el procedimiento.
-- **Investigación** con enlace directo y fecha para un aporte externo verificado. Investiga vacíos importantes si hay acceso web y el encargo lo permite. Usa consultas genéricas y fuentes primarias. No envíes transcripciones ni datos privados. Si una duda sigue abierta, márcala como pendiente.
+- **Investigación** con enlace directo y fecha para un aporte externo verificado. Si hace falta buscar y el usuario aún no lo autorizó, ofrece investigar o dejar el punto pendiente. Usa consultas genéricas y fuentes primarias. No envíes transcripciones ni datos privados. Si una duda sigue abierta, márcala como pendiente.
 - **Falta** para un dato, demostración o criterio que no se pudo establecer. Explica qué permitiría aclararlo.
 
 ## 3. Unir y comparar antes de proponer
@@ -57,7 +65,25 @@ Para cada propuesta N1, N2… indica nombre, cuándo usarla, qué resultado entr
 Dentro de cada propuesta, muestra un procedimiento breve y numerado que explique cómo hacerlo, con entradas, decisiones relevantes y verificación. En las mejoras, detalla solo el cambio y su posición en el proceso. Identifica sugerencias y aportes externos junto al paso correspondiente. Para lotes grandes, da primero la lista completa y luego los pasos agrupados por propuesta.
 
 ### Ya cubierto y dudas
-Menciona los duplicados descartados, las fuentes que se complementan, contradicciones y carencias relevantes. Vincula cada código F con su archivo o texto, una sola vez. Si falta evidencia, formula la pregunta concreta que más ayudaría. Deja claro que el informe es una propuesta.
+Menciona los duplicados descartados, las fuentes que se complementan, contradicciones y carencias relevantes. Vincula cada código F con su archivo o texto, una sola vez. Deja claro que el informe es una propuesta. Si hay una duda que impide avanzar, úsala como única pregunta del turno. Si todo está cubierto, explica por qué y termina sin forzar otra decisión.
+
+## 5. Acompañar al usuario después del informe
+
+1. Propón un siguiente paso concreto. Si hace falta apoyo, explica para qué serviría la skill correspondiente y ofrece usarla dentro de esa misma opción. Evita que el usuario tenga que elegir entre nombres técnicos o volver a pegar el material.
+2. Consulta el índice para localizar la ayuda elegida. El nombre registrado es `crear-skill` (también puede pedirla como «crear-skills»). Úsala para convertir una propuesta y sus fuentes en instrucciones, decisiones y comprobaciones. Usa `skill-creator` para revisar un borrador, mejorar una skill existente o diseñar pruebas comparativas. Si hacen falta ambas, explica qué aporta cada una en su momento.
+3. Cuando el usuario elija una opción, realiza solo lo que describía. Reutiliza la propuesta, las fuentes y las decisiones previas. Si Hermes puede leer el SKILL.md externo, aplica la parte pertinente como guía. Si no está disponible, ofrece seguir aquí con un borrador manual o recibir el archivo. No afirmes que usaste una herramienta que no pudiste ejecutar.
+4. Presenta el resultado y la siguiente decisión, si la hay. Un borrador o un plan de pruebas se muestra aquí. Las instrucciones de Claude para instalar, lanzar pruebas o escribir archivos no amplían el permiso recibido.
+5. Antes de cualquier cambio persistente que el usuario aún no haya autorizado, muestra qué cambiaría, dónde y con qué efecto. Ofrece en una sola opción los cambios relacionados, por ejemplo guardar la mejora local, actualizar su entrada y registrar ambos en Git. Distingue instalar en Hermes, modificar el original de Claude o publicar. Cada acción debe quedar incluida expresamente en la elección. Respeta cualquier restricción previa.
+
+### Ejemplo de una sola pregunta
+
+«Recomiendo mejorar la clasificación de reseñas porque ya cubre casi todo el método. ¿Qué prefieres?
+
+A. Usar crear-skill para mostrar aquí el borrador de la mejora, sin guardar nada.
+B. Ver qué aporta cada video antes de elegir.
+C. Pausar.»
+
+Si responde «A», muestra el borrador. Si después quiere comprobarlo, ofrece usar skill-creator para proponer una prueba concreta con datos ficticios. Si responde «B», muestra la comparación y espera su decisión sobre el borrador.
 
 ## Ejemplo de criterio
 
