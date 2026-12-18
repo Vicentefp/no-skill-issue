@@ -311,6 +311,33 @@
       "fuentes": [
         "Video 8 years of marketing advice in 70 minutes y video corto de ganchos con IA, capturados el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-012",
+      "nombre": "mejorar-modelo-de-negocio",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/mejorar-modelo-de-negocio/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/mejorar-modelo-de-negocio/SKILL.md",
+      "objetivo": "Mejorar un modelo de negocio hasta que sea una buena idea: valor único, posicionamiento, cinco ventajas y reglas de números, con decisiones tomadas y límites para agentes autónomos.",
+      "capacidades": [
+        "Pruebas de estrategia: opuestos, cómo y sin juicios de valor",
+        "Posicionamiento y contraposición",
+        "Puntaje y rediseño de cinco ventajas (retención, margen, mercado, escala, foso)",
+        "Reglas de números: precio vs cierre, LTV/CAC por pasos con personas, payback, margen bruto, retención, prepago",
+        "Calculadora determinista del modelo",
+        "Lista de medición con acciones automáticas y límites autorizados para agentes",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Descripción del modelo de negocio y sus números disponibles"
+      ],
+      "salidas": [
+        "Modelo mejorado decidido con cifras, supuestos, métricas con acciones y límites autorizados"
+      ],
+      "fuentes": [
+        "Cinco videos de estrategia, posicionamiento, cinco ventajas, 12 reglas prácticas y primeros 100 000, capturados el 2026-12-18"
+      ]
     }
   ]
 }
