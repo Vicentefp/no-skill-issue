@@ -253,6 +253,35 @@
       "nombres_anteriores": [
         "app-web-ia-firebase-stripe"
       ]
+    },
+    {
+      "id": "SK-010",
+      "nombre": "construir-marca-personal",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/construir-marca-personal/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/construir-marca-personal/SKILL.md",
+      "objetivo": "Construir una marca personal o de negocio de forma intencional, desde definirla y posicionarla hasta el contenido, el equipo y la monetización.",
+      "capacidades": [
+        "Resultado deseado, asociaciones y posicionamiento",
+        "Historia de marca en tres partes y elección de temas",
+        "Formato, plataformas y cadencia de publicación",
+        "Narrativa, comunidad, escala y experimentación",
+        "Hoja de multiplicadores para medir contenido",
+        "Contratación, incorporación, desarrollo y cultura del equipo",
+        "Modelo de monetización y progresión de ofertas",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Resultado que busca el usuario y su audiencia",
+        "Tema, experiencia, tiempo y equipo disponibles"
+      ],
+      "salidas": [
+        "Plan de marca, contenido, equipo y monetización con entregables listos para usar"
+      ],
+      "fuentes": [
+        "Curso en video How to Build a Personal Brand (Full Course), capturado el 2026-12-18"
+      ]
     }
   ]
 }
