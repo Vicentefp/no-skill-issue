@@ -366,6 +366,35 @@
       "fuentes": [
         "Video del equipo de ventas de 100 millones (caps. 6, 23 y 24), capturado el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-014",
+      "nombre": "agente-calificador-de-leads",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agente-calificador-de-leads/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-calificador-de-leads/SKILL.md",
+      "objetivo": "Atender cada lead nuevo con un agente de IA: respuesta rápida, validación, descubrimiento, calificación BANT, reserva de cita y nota de traspaso al cerrador, con diagnóstico del embudo.",
+      "capacidades": [
+        "Respuesta en menos de 60 segundos y validación del lead",
+        "Apertura con aviso de IA y primer sí",
+        "Descubrimiento y calificación BANT",
+        "Reserva en pocos días con todos los decisores",
+        "Nota de traspaso de seis líneas",
+        "Cadencia de siete contactos y diagnóstico por etapa",
+        "Límites autorizados y escalamiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Lead nuevo con su origen y consentimiento",
+        "Catálogo, perfil de lead y límites autorizados"
+      ],
+      "salidas": [
+        "Lead calificado y reservado, o descartado/seguimiento, con registro y nota de traspaso"
+      ],
+      "fuentes": [
+        "Video del equipo de ventas de 100 millones (caps. 6, 11, 12, 20, 22 y 23) y video de 12 reglas (regla 4), capturados el 2026-12-18"
+      ]
     }
   ]
 }
