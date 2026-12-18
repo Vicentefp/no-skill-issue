@@ -395,6 +395,35 @@
       "fuentes": [
         "Video del equipo de ventas de 100 millones (caps. 6, 11, 12, 20, 22 y 23) y video de 12 reglas (regla 4), capturados el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-015",
+      "nombre": "agente-de-seguimiento-y-reactivacion",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agente-de-seguimiento-y-reactivacion/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-de-seguimiento-y-reactivacion/SKILL.md",
+      "objetivo": "Dar seguimiento a los leads con un agente de IA: confirmar y adelantar citas, recuperar ausencias, mantener BAM FAM, reactivar el pipeline con una escalera de valor y barrer la lista.",
+      "capacidades": [
+        "Prioridad de la lista de trabajo",
+        "Adelantar la cita y línea de tiempo de confirmación",
+        "Recuperar ausencias con salida digna",
+        "BAM FAM con prueba y valor",
+        "Escalera de valor de cuatro pasos",
+        "Barrido de oportunidades paradas y referidos",
+        "Límites autorizados y escalamiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Lista de leads con estados y notas",
+        "Límites autorizados y hechos de escasez verificables"
+      ],
+      "salidas": [
+        "Registro por lead y resumen del barrido con oportunidades recuperadas"
+      ],
+      "fuentes": [
+        "Video del equipo de ventas de 100 millones (caps. 20, 21 y 23), capturado el 2026-12-18"
+      ]
     }
   ]
 }
