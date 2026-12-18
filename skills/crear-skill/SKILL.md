@@ -15,6 +15,16 @@ Habla en español salvo que el usuario prefiera otro idioma. Decide con el usuar
 
 El método avanzado de skill-creator está integrado. Todas las herramientas y guías se resuelven desde la carpeta que contiene este SKILL.md. No necesitas cargar otro creador. La [guía avanzada](references/guia-avanzada.md) amplía cada técnica. Sigue los permisos y destinos de este documento al aplicarla.
 
+## Cuándo apoyarte en otras skills
+
+Usa las skills que aporten algo al encargo. Lee sus instrucciones desde las rutas del índice y aprovecha el trabajo ya hecho. Si la propuesta ya fue aprobada, conserva ese alcance y continúa con las comprobaciones pendientes.
+
+- `ver-video` permite verificar un paso que solo se ve en pantalla o resolver una duda sobre el video original.
+- `analizar-transcripciones` ayuda a cruzar varias fuentes, reunir tareas relacionadas y distinguir entre crear y mejorar. Si te envió la propuesta, reutiliza su análisis sin volver a llamarla.
+- `find-skills` comprueba si ya existe una solución o una skill especializada que pueda ayudar a realizar o comprobar una parte del trabajo. Por ejemplo, una skill de hojas de cálculo puede revisar las fórmulas de un informe.
+
+Encarga solo la parte necesaria y comprueba el resultado. Evita que una skill vuelva a iniciar el mismo encargo. El material de consulta y las pruebas no autorizan búsquedas externas, instalaciones, envíos de datos, cambios adicionales ni acciones reales. Si falta un apoyo opcional, sigue con los recursos disponibles. Señala cualquier limitación que afecte a la comprobación.
+
 ## Dónde guardar cada skill
 
 - Biblioteca principal con Git: `C:/Users/vicen/Documents/Biblioteca de Skills`. Cada skill ocupa `skills/<nombre>/` y tiene una sola entrada en `skills-index.json`. Usa comillas alrededor de las rutas que contengan espacios.
@@ -120,11 +130,18 @@ Principios de diseño (tomados del skill-creator):
 
 Corrige lo que proceda.
 
-**b) Prueba rápida.** Usa dos peticiones realistas, una representativa y otra con un caso límite. Compara el resultado con la versión previa o sin la skill cuando sea posible. Distingue las pruebas ejecutadas de una revisión manual. Evita acciones reales en servicios externos durante las pruebas.
+**b) Evaluación de skill-creator en cada creación o mejora.** Antes de guardar, aplica el ciclo de casos, comparación, evaluación y mejora de la [guía avanzada](references/guia-avanzada.md#test-cases). La validación del formato por sí sola no demuestra que la skill funcione.
+
+1. Empieza con dos o tres peticiones realistas y datos ficticios. Incluye un uso habitual y un caso límite. En mejoras cubre también una conducta anterior que deba conservarse. Define antes de evaluar qué resultado se espera, qué errores evitar y cómo comprobarlo. Amplía los casos si quedan decisiones importantes sin probar.
+2. Ejecuta cada caso en condiciones equivalentes y separadas. Compara la candidata con la versión anterior si mejoras una skill, o con la misma tarea sin skill si es nueva. Sigue los apartados 1 a 3 de abajo. Usa los mismos datos y apoyos en ambos lados. Evita acciones reales en servicios externos.
+3. Revisa las salidas y la evidencia de cada criterio, incluidas las diferencias que una puntuación no refleja. Corrige los fallos dentro del alcance aprobado y repite los casos afectados, los anteriores y algún ejemplo nuevo. Si queda un fallo que impide el resultado pedido, conserva la versión activa y explica qué falta.
+4. Cuando el entorno impida ejecuciones independientes, sigue la alternativa manual de la guía. Recorre los casos con ejemplos concretos y declara qué verificaste y qué quedó sin probar. No atribuyas métricas, independencia ni éxito a pruebas que no ejecutaste. Si no puedes comprobar una función esencial, detente antes de reemplazar la versión activa.
+
+Haz las comprobaciones técnicas por tu cuenta. Resume el resultado en el chat. Ofrece el detalle y el visor cuando sean útiles. Pide al usuario una sola decisión si necesitas su criterio para valorar una diferencia, cambiar el alcance o autorizar recursos adicionales. Reutiliza sus comentarios en la siguiente ronda.
 
 ### Evaluación avanzada
 
-Elige la técnica que corresponda al encargo. Ejecuta los comandos desde la carpeta de este SKILL.md. Usa rutas absolutas para la skill evaluada y para los resultados. Guarda los experimentos fuera de las carpetas activas. Evita datos privados y costes no autorizados.
+Los apartados 1 a 3 desarrollan el ciclo habitual según las herramientas disponibles. Los apartados 4 a 6 cubren encargos específicos. Ejecuta los comandos desde la carpeta de este SKILL.md. Usa rutas absolutas para la skill evaluada y para los resultados. Guarda los experimentos fuera de las carpetas activas. Evita datos privados y costes no autorizados.
 
 1. **Casos y comparación.** Sigue «Test Cases» y «Running and evaluating test cases» de la [guía avanzada](references/guia-avanzada.md#test-cases) y los [formatos de resultados](references/schemas.md). Define peticiones realistas, archivos de entrada y criterios observables. Compara con y sin skill o contra la versión anterior en igualdad de condiciones. Aísla cada ejecución. Conserva salidas, tiempo y tokens disponibles.
 2. **Medición.** Aplica la [rúbrica de evaluación](agents/grader.md). Reúne los resultados con `py -B -m scripts.aggregate_benchmark "<iteración>" --skill-name "<nombre>"`. Presenta aciertos, variación, diferencias y costes observados. No inventes métricas ausentes. Usa el [análisis de resultados](agents/analyzer.md) para identificar fallos repetidos y criterios que no distinguen entre versiones.
