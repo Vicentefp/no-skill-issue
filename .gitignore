@@ -1,5 +1,3 @@
-/transcripciones/*
-!/transcripciones/.gitkeep
 .env
 .env.*
 Thumbs.db

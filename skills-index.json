@@ -35,6 +35,7 @@
       "capacidades": [
         "Extraer pasos, decisiones y criterios con sus fuentes",
         "Identificar vacíos y contradicciones",
+        "Consultar find-skills para reutilizar soluciones antes de crear otra",
         "Diseñar o actualizar una skill",
         "Comparar versiones con pruebas, métricas, revisión visual y evaluación a ciegas",
         "Optimizar la descripción y evaluar cuándo se activa la skill",
@@ -65,6 +66,7 @@
       "capacidades": [
         "Extraer procedimientos con evidencia",
         "Unificar tareas equivalentes",
+        "Consultar find-skills y mostrar alternativas autorizadas sin instalar nada",
         "Comparar capacidades con las skills existentes",
         "Explicar cómo aplicar cada método y qué falta",
         "Presentar propuestas en el chat sin alterar la biblioteca",
@@ -79,6 +81,24 @@
         "Informe en el chat con propuestas, coincidencias y dudas"
       ],
       "fuentes": []
+    },
+    {
+      "id": "SK-005",
+      "nombre": "find-skills",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/find-skills/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/find-skills/SKILL.md",
+      "objetivo": "Encontrar soluciones locales o públicas y comparar su utilidad antes de crear otra skill.",
+      "capacidades": [
+        "Buscar coincidencias por objetivo, entradas y resultado",
+        "Contrastar alternativas públicas cuando el usuario lo autorice",
+        "Revisar procedencia, licencia, dependencias y permisos",
+        "Recomendar reutilizar, complementar, adaptar o crear sin instalar automáticamente"
+      ],
+      "entradas": ["Tarea o capacidad deseada", "Catálogo y skills disponibles"],
+      "salidas": ["Recomendación en el chat con coincidencias, diferencias y fuentes"],
+      "fuentes": ["Versión local original de find-skills, conservada en Git en 185f134"]
     }
   ]
 }

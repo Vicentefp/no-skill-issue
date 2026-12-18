@@ -1,51 +1,43 @@
-Cómo usar la biblioteca
+Biblioteca de Skills
 
-1. Deja una o varias transcripciones de texto en la carpeta transcripciones.
-   Usa nombres que reconozcas, por ejemplo ventas-01.txt y ventas-02.srt.
-2. Copia este mensaje en el chat de Hermes con acceso a tus archivos locales.
+1. Pega o adjunta las transcripciones en el chat. También puedes indicar la
+   ruta de archivos o de una carpeta externa que quieras analizar.
+2. Escribe «Cruza estas transcripciones con mis skills. Dime aquí qué puedo
+   reutilizar, qué conviene mejorar y qué falta crear».
+3. Elige una propuesta. El asistente te guía con una pregunta por vez.
+   Puedes responder con una letra, pedir más detalles o pausar.
 
-Lee C:\Users\vicen\Documents\biblioteca-conocimiento\skills\analizar-transcripciones\SKILL.md y sigue sus instrucciones. Cruza los archivos de la carpeta transcripciones con skills-index.json. Dame aquí el informe y guíame paso a paso. Hazme una pregunta a la vez con opciones cortas. Espera mi elección y no cambies archivos.
+Si tu asistente no reconoce la skill, pega este mensaje junto al material.
 
-3. Elige el siguiente paso con una letra o con tus palabras. Hermes te dirá
-   qué recomienda y por qué. Puedes pedir «más detalle», «cambiar» o «pausa».
-   Ver un borrador deja todos los archivos intactos.
+Lee "C:\Users\vicen\Documents\Biblioteca de Skills\skills\analizar-transcripciones\SKILL.md" y sigue sus instrucciones con el material que te compartí. Dame el informe aquí. Espera mi decisión antes de hacer cambios.
 
-Para crear, mejorar y probar usa una sola skill, crear-skill. Puedes decir
-«Convierte la propuesta C1 en un borrador» o «Compara este borrador con la
-versión anterior y dime qué mejoró». También puedes pedir una comparación
-a ciegas, revisar cuándo se activa o preparar un paquete .skill.
-La optimización automática de la activación necesita la CLI de Claude.
-Guardar, instalar o conectar algo requiere que tú lo pidas o lo apruebes.
+Cómo funciona
 
-Si ya tienes el texto en el chat, puedes sustituir «los archivos de la carpeta
-transcripciones» por «las transcripciones que pego a continuación». También
-puedes indicar nombres concretos o una subcarpeta para trabajar por lotes.
+- ver-video obtiene evidencia de un video cuando la necesitas.
+- analizar-transcripciones compara varias fuentes y agrupa tareas repetidas.
+- find-skills busca primero entre tus skills. Si falta una capacidad, te
+  ofrece buscar alternativas públicas sin compartir tu material. Te explica
+  qué aporta cada alternativa y qué permisos requeriría.
+- crear-skill prepara, prueba y guarda la opción que apruebes. También permite
+  comparar versiones, mejorar la activación y empaquetar. La optimización
+  automática de la activación requiere la CLI de Claude.
 
-Qué contiene la carpeta
+Puedes empezar directamente con «Busca si tengo una skill para comparar
+precios» o «Usa crear-skill para mejorar la propuesta C1». Una búsqueda o
+un borrador no autorizan instalaciones ni cambios.
 
-- skills/ guarda la versión principal de cada skill con todos sus recursos.
-- C:\Users\vicen\.agents\skills contiene la copia compartida para los
-  asistentes que buscan skills en esa ubicación.
-- skills-index.json contiene una entrada por skill. El campo ruta apunta a
-  la versión principal y ruta_compartida indica dónde está la copia.
-- transcripciones/ guarda los textos de trabajo. Git los excluye para que el
-  contenido original quede fuera del historial. Conserva tus propios respaldos.
+Dónde está cada cosa
 
-Cómo acumular mejoras
+La biblioteca contiene las skills y un único catálogo, skills-index.json.
+Las transcripciones se leen desde el lugar que indiques y quedan fuera de la
+biblioteca. El informe se entrega en el chat.
 
-Pide «Usa crear-skill para preparar esta mejora». Cuando apruebes guardarla,
-crear-skill debe actualizar ambas carpetas, comparar los archivos y guardar
-la versión principal y su entrada del índice en el mismo commit de Git.
-Si las copias difieren antes de empezar, debe preguntarte cómo conciliarlas.
-Los cambios manuales fuera de ese flujo no se sincronizan por sí solos.
+La carpeta skills contiene la versión principal. La copia compartida está
+en C:\Users\vicen\.agents\skills. El índice identifica ambas rutas en una
+sola entrada. Al aprobar un cambio, crear-skill comprueba las dos copias y
+registra la versión principal y el índice en un mismo commit local de Git.
+Las ediciones manuales fuera de ese flujo no se sincronizan solas.
 
-Git conserva el historial local de esta carpeta. En una terminal aquí, usa
-git log --oneline para ver los cambios y git show para revisar el último.
-No hay publicación automática. Las copias externas a la biblioteca quedan
-fuera de este historial.
-
-Si un asistente no detecta .agents o tiene otra skill con el mismo nombre,
-indícale el archivo exacto. Por ejemplo, para usar la versión de esta biblioteca
-en Hermes con acceso local, pega el siguiente mensaje.
-
-Lee C:\Users\vicen\Documents\biblioteca-conocimiento\skills\crear-skill\SKILL.md y guíame para preparar una skill. Antes de guardar, muéstrame la propuesta.
+Para revisar cambios desde esta carpeta usa git log --oneline y git show.
+Los asistentes que no exploran .agents pueden leer directamente el SKILL.md
+correspondiente si tienen acceso a tus archivos.
