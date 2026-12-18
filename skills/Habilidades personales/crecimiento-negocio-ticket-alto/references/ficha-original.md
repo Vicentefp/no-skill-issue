@@ -40,3 +40,38 @@ Regla = el autor la presenta como necesaria. Opinión = preferencia o anécdota.
 | 11 | Embudos VSSL, webinar, comunidad, mensajes | detalle-embudos |
 | 12 | Historias, imanes, post-reserva, copy | detalle-embudos; detalle-conversion-medicion; detalle-herramientas-automatizacion |
 | 13 | Herramientas, CRM, panel, equipo de ventas | detalle-herramientas-automatizacion; detalle-conversion-medicion |
+
+## Matriz de cobertura: fuente 2
+| Cap. | Tema | Dónde está |
+|---|---|---|
+| 1 | Modelo y estructura | detalle-2a §1 |
+| 2 | Nicho, DPF | detalle-2a §2 |
+| 3 | Caso 182,5 mil USD | detalle-2a §3 |
+| 4 | Captación de leads, plataformas | detalle-2a §4 |
+| 5 | Perfil de Instagram 80/20 | detalle-2a §5 |
+| 6 | Mensajes, propuesta, video | detalle-2a §6 |
+| 7 | Entrevista 48k con 2 clientes | detalle-2a §7 |
+| 8 | Automatizar con asistentes | detalle-2a §8 |
+| 9 | Entrevista 30k en 90 días | detalle-2a §9 |
+| 10 | Llamada de cierre | detalle-2a §10 |
+| 11 | Contrato | detalle-2a §11 |
+| 12 | Pagos y financiación | detalle-2b §1 |
+| 13 | Crear la oferta | detalle-2b §2 |
+| 14 | Ticket bajo | detalle-2b §3 |
+| 15 | Caso 1,2 M | detalle-2b §4 |
+| 16 | Página | detalle-2c §1 |
+| 17 | Entrevista 60k | detalle-2c §2 |
+| 18 | VSSL | detalle-2c §3 |
+| 19 | Formulario | detalle-2c §4 |
+| 20 | Post-reserva | detalle-2c §5 |
+| 21 | Equipo de ventas | detalle-2d §1 |
+| 22 | Entrevista 2 M/mes | detalle-2d §2 |
+| 23 | Marco de ventas | detalle-2d §3 |
+| 24 | CRM | detalle-2d §4 |
+| 25 | Lanzamiento | detalle-2d §5 |
+| 26 | Retención | detalle-2d §6 |
+| 27 | Contenido orgánico | detalle-2d §7 |
+| 28 | Estrategia de YouTube | detalle-2d §8 |
+| 29 | Coaching 70k | detalle-2d §9 |
+| 30 | Anuncios | detalle-2d §10 |
+| 31 | Cierre (promoción) | excluido |

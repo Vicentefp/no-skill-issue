@@ -5,7 +5,7 @@ description: "Guía de crecimiento para cualquier negocio que vende un servicio,
 
 # Crecimiento para negocios de ticket alto
 
-Método adaptado del curso «growth operating A to Z» (ver `references/fuentes.md`). El autor lo aplica a creadores de contenido; aquí se generaliza a cualquier negocio que vende algo de varios miles de dólares con llamada de ventas. Produce un entregable concreto por etapa (oferta con precio, guion, estructura de embudo, plan de anuncios, panel de métricas), no consejos sueltos.
+Método adaptado de dos cursos de operación de crecimiento (ver `references/fuentes.md`; el curso 1 es «growth operating A to Z» y el curso 2 un curso largo de «info operating»). El autor lo aplica a creadores de contenido; aquí se generaliza a cualquier negocio que vende algo de varios miles de dólares con llamada de ventas. Produce un entregable concreto por etapa (oferta con precio, guion, estructura de embudo, plan de anuncios, panel de métricas), no consejos sueltos.
 
 Las cifras del curso (tasa de cierre, precios, volumen de anuncios) son **puntos de partida del autor**, no reglas. Dilo cuando las uses y contrástalas con los datos del usuario.
 
@@ -22,7 +22,10 @@ Pide solo lo que falte: qué vende y a quién, precio actual, canales de captaci
 | Pocos leads | 3. Tráfico y anuncios | `references/detalle-trafico-anuncios.md` |
 | Hay tráfico pero no reservan llamadas | 4. Embudos | `references/detalle-embudos.md` |
 | Reservan y no asisten, asisten y no compran, nadie mide | 5. Conversión y medición | `references/detalle-conversion-medicion.md` y `detalle-herramientas-automatizacion.md` |
-| No tiene audiencia y debe salir a buscar clientes | 6. Prospección saliente | `references/detalle-prospeccion.md` |
+| No tiene audiencia y debe salir a buscar clientes | 6. Prospección saliente | `references/detalle-prospeccion.md` y `detalle-2a-nicho-prospeccion-cierre.md` |
+| Cobrar, financiar a compradores o decidir qué niveles de oferta tener | Oferta y pagos | `references/detalle-2b-pagos-oferta-comunidad.md` |
+| Página, VSSL o formulario que no convierten; baja asistencia | Páginas y formulario | `references/detalle-2c-pagina-vssl-formulario-postreserva.md` |
+| Equipo de ventas, marco de seguimiento, contenido en redes y YouTube, anuncios | Ventas y contenido | `references/detalle-2d-ventas-crm-contenido-ads.md` |
 | No sabe si su oferta o nicho soporta ticket alto, o necesita perfil y contenido que generen confianza | 0. Aptitud y autoridad | `references/detalle-aptitud-perfil-contenido.md` |
 | Montar formularios, calendario, automatizaciones, CRM y panel | Herramientas | `references/detalle-herramientas-automatizacion.md` |
 
@@ -77,4 +80,5 @@ Resumen del diagnóstico (3 líneas) → entregable de la etapa → supuestos �
 - `references/fuentes.md`: procedencia y límites del material.
 - `references/ficha-original.md`: ficha depurada con citas por minuto, separando regla, opinión y huecos.
 - `references/detalle-*.md`: lee solo el de la etapa elegida.
+- Segunda fuente (curso 2, modelo de socio-operador de creadores): `detalle-2a-nicho-prospeccion-cierre.md` (nicho, captación, mensajes, automatización con asistentes, llamada, contrato), `detalle-2b-pagos-oferta-comunidad.md` (pagos, financiación, tipos de oferta, comunidad de ticket bajo), `detalle-2c-pagina-vssl-formulario-postreserva.md` (página, VSSL, formulario, asistencia) y `detalle-2d-ventas-crm-contenido-ads.md` (equipo de ventas, marco de ventas, CRM, lanzamiento, retención, contenido orgánico y YouTube, anuncios).
 - Para montar un sistema de aprendizaje con agentes de IA usa `marketing-engineer-growth-os`.
