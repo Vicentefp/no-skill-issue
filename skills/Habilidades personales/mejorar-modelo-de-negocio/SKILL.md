@@ -28,7 +28,7 @@ Pide solo lo que falte: qué vende, a quién, precio, costo de entregarlo, cómo
 | 2. Posicionamiento | Elige **un** eje (nicho/habilidad, disponibilidad, rapidez, precio o ventaja de producto), segmento y contraposición | Se resume en un titular de 3 segundos y alguien grande no podría copiarlo sin dañarse | `detalle-2` |
 | 3. Cinco ventajas | Puntúa 0–5 y rediseña para subir las más bajas, empezando por retención | Cada baja tiene un cambio concreto en el modelo | `detalle-3` |
 | 4. Números | Aplica las reglas con `scripts/calcular_modelo.py` | Cada regla queda cumple / no cumple / sin dato | `detalle-4` |
-| 5. Arranque y recursos | Reduce a un 1-1-1 (un producto, un avatar, un canal) y asigna presupuesto por categoría | Un solo foco y un tope por categoría | `detalle-5` |
+| 5. Arranque y recursos | Reduce a un 1-1-1 (un producto, un avatar, un canal), **elige un embudo** y asigna presupuesto por categoría | Un solo foco, un embudo con su razón y un tope por categoría | `detalle-5`, `detalle-6` |
 | 6. Rediseño y repaso | Escribe el modelo mejorado (`plantilla-modelo-mejorado.md`) y **vuelve a correr las fases 1–4 sobre él** (hasta 3 vueltas) | Pasa todo o deja el bloqueo dicho con su causa | — |
 
 ## Principios (el porqué)
@@ -67,6 +67,7 @@ Pide solo lo que falte: qué vende, a quién, precio, costo de entregarlo, cómo
 ## Referencias
 - `references/fuentes.md` y `references/ficha-original.md`: procedencia, cobertura por capítulo, regla vs opinión y huecos.
 - `references/detalle-1-estrategia-y-valor-unico.md` · `detalle-2-posicionamiento.md` · `detalle-3-ventajas-del-negocio.md` · `detalle-4-reglas-de-numeros.md` · `detalle-5-arranque-y-recursos.md`.
+- `references/detalle-6-eleccion-de-embudo.md`: ampliación para elegir el embudo (seminario web, carta de video con llamada, desafío, bajo a alto precio, perfil y comunidad).
 - `references/plantilla-modelo-mejorado.md` y `references/limites-autorizados.md`.
 - `scripts/calcular_modelo.py`: precio mínimo por margen, LTV por retención, razón LTV/CAC objetivo y CAC máximo, múltiplo de precio por cierre y recuperación en 30 días. `py -B scripts/calcular_modelo.py --test` corre las autopruebas.
 - Para el embudo y las ofertas de ticket alto usa `vender-ofertas-alto-valor`; para anuncios usa `marketing-de-anuncios`; para marca y contenido, `construir-marca-personal`.

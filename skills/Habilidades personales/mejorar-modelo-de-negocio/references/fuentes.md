@@ -23,3 +23,6 @@ Los videos `[V]`, `[F]` y `[R]` son del mismo autor (empresario con cartera de e
 - Nombres de marcas y personas vienen de transcripción automática; la ortografía puede variar.
 - Varios datos son afirmaciones sin fuente (crecimiento de sectores, porcentajes de abandono, conversión en plataformas, cifras de empresas de ejemplo). Se rotulan «del autor».
 - Los videos `[R]` y `[V]` son de **ventas y negocios de servicios y de información**; las reglas pueden no calzar en negocios físicos o de capital intensivo.
+
+## Ampliación 2026-12-18
+- Video «ranking de seis embudos para negocios de información» (youtube.com/watch?v=GadSZVDjn5M), ~16 min. Promoción de servicios del autor y de su «habilidad» gratuita: excluida. Las notas son opiniones del autor, sin verificar.

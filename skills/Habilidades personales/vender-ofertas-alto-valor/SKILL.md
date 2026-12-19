@@ -93,4 +93,5 @@ Esta skill está pensada para crecer. Lo que ya tiene no se borra ni se reescrib
 - Añade el aporte a la matriz de `references/ficha-original.md` y enlázalo desde la sección Referencias de este archivo.
 - Lo que sea del autor o del usuario y no de la fuente original se marca como `[complemento]`.
 - Agentes que ejecutan la venta: `agente-calificador-de-leads`, `agente-cerrador-de-ventas`, `agente-de-seguimiento-y-reactivacion` y `supervisor-de-agentes-de-ventas`. Para mejorar el modelo y los números: `mejorar-modelo-de-negocio`.
+- Para elegir el embudo: `mejorar-modelo-de-negocio` (`detalle-6`). Para operar anuncios en Meta: `operar-anuncios-en-meta`.
 - `references/ampliaciones.md`: aportes nuevos que se suman a esta skill (ver «Ampliar esta skill con información nueva»).

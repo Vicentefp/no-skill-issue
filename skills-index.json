@@ -142,7 +142,8 @@
         "VSSL, formulario, post-reserva y marco de seguimiento",
         "Equipo de ventas, contenido orgánico y estrategia de YouTube",
         "Ampliaciones y nueva información",
-        "Enlace con agentes de ventas y registro del contraste sobre el guion"
+        "Enlace con agentes de ventas y registro del contraste sobre el guion",
+        "Enlace con elección de embudo y operación de anuncios en Meta"
       ],
       "entradas": [
         "Descripción del negocio y su oferta",
@@ -154,7 +155,8 @@
       "fuentes": [
         "Curso en video «growth operating A to Z», transcripción capturada el 2026-12-18",
         "Curso largo de info operating (6 h 34 min), transcripción capturada el 2026-12-18",
-        "Video del equipo de ventas de 100 millones, capturado el 2026-12-18"
+        "Video del equipo de ventas de 100 millones, capturado el 2026-12-18",
+        "Ranking de seis embudos y guía de Meta, capturados el 2026-12-18"
       ],
       "nombres_anteriores": [
         "crecimiento-negocio-ticket-alto",
@@ -304,7 +306,8 @@
         "Atribución y diagnóstico de restricciones del embudo",
         "IA como multiplicador y clientes sintéticos",
         "Ampliaciones y nueva información",
-        "Reglas de caja y volumen: recuperar el costo en 30 días, regla de 100 y respuesta rápida a leads (con LTV/CAC en contraste)"
+        "Reglas de caja y volumen: recuperar el costo en 30 días, regla de 100 y respuesta rápida a leads (con LTV/CAC en contraste)",
+        "Enlace con la operación específica en Meta y registro del contraste sobre el uso de IA en guiones"
       ],
       "entradas": [
         "Qué vende, a quién, precio y margen",
@@ -315,7 +318,8 @@
       ],
       "fuentes": [
         "Video 8 years of marketing advice in 70 minutes y video corto de ganchos con IA, capturados el 2026-12-18",
-        "Video de 12 reglas prácticas, capturado el 2026-12-18"
+        "Video de 12 reglas prácticas, capturado el 2026-12-18",
+        "Guía de anuncios en Meta, capturada el 2026-12-18"
       ]
     },
     {
@@ -333,7 +337,8 @@
         "Reglas de números: precio vs cierre, LTV/CAC por pasos con personas, payback, margen bruto, retención, prepago",
         "Calculadora determinista del modelo",
         "Lista de medición con acciones automáticas y límites autorizados para agentes",
-        "Ampliaciones y nueva información"
+        "Ampliaciones y nueva información",
+        "Elección del embudo de ventas (seminario web, llamada, desafío, bajo a alto precio, perfil, comunidad)"
       ],
       "entradas": [
         "Descripción del modelo de negocio y sus números disponibles"
@@ -342,7 +347,8 @@
         "Modelo mejorado decidido con cifras, supuestos, métricas con acciones y límites autorizados"
       ],
       "fuentes": [
-        "Cinco videos de estrategia, posicionamiento, cinco ventajas, 12 reglas prácticas y primeros 100 000, capturados el 2026-12-18"
+        "Cinco videos de estrategia, posicionamiento, cinco ventajas, 12 reglas prácticas y primeros 100 000, capturados el 2026-12-18",
+        "Video de ranking de seis embudos, capturado el 2026-12-18"
       ]
     },
     {
@@ -515,6 +521,64 @@
       ],
       "fuentes": [
         "Charla de marca y contenido (cap. 23), capturada el 2026-12-18"
+      ]
+    },
+    {
+      "id": "SK-019",
+      "nombre": "priorizar-y-planificar-crecimiento",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/priorizar-y-planificar-crecimiento/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/priorizar-y-planificar-crecimiento/SKILL.md",
+      "objetivo": "Decidir cada semana en qué enfocar el negocio: 80/20 anidado, motores de la meta, restricción única, asientos clave, reasignación del 10 % y decisión con 40-70 % de información.",
+      "capacidades": [
+        "80/20 en varios niveles hasta algo accionable",
+        "Descomposición de una meta en motores con calculadora",
+        "Restricción única con la pregunta de mayor impacto",
+        "Asientos clave y asignación de lo mejor a pocos roles",
+        "Reasignación del 10 % del presupuesto con límites",
+        "Decisión con 40-70 % de información y revisión semanal",
+        "Límites autorizados y escalamiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Meta con fecha, motores actuales, gastos con resultado y roles o agentes",
+        "Límites autorizados"
+      ],
+      "salidas": [
+        "Plan semanal con una prioridad, asignaciones, reasignaciones y pendientes de aprobación"
+      ],
+      "fuentes": [
+        "Video de nueve lecciones de una consultora de élite, capturado el 2026-12-18"
+      ]
+    },
+    {
+      "id": "SK-020",
+      "nombre": "operar-anuncios-en-meta",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/operar-anuncios-en-meta/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/operar-anuncios-en-meta/SKILL.md",
+      "objetivo": "Planificar y operar anuncios de pago en Meta para ofertas de información, coaching y servicios: eventos y píxel, ángulos y guiones, y reglas de escalado dentro de límites autorizados.",
+      "capacidades": [
+        "Diseño de eventos y cuidado de datos del píxel",
+        "Matriz de 15-30 ángulos por subpúblico y un guion por anuncio",
+        "Estructura situación-reencuadre-prueba-llamado y cambios de creencia",
+        "Mercado en el momento de compra y ganchos mayoritarios",
+        "Reglas de escalado y techos con calculadora",
+        "Estructura automática para descubrir y manual para escalar",
+        "Límites autorizados y cumplimiento",
+        "Ampliaciones y nueva información"
+      ],
+      "entradas": [
+        "Oferta, precio, margen, cliente ideal y embudo",
+        "Topes autorizados e investigación real del cliente"
+      ],
+      "salidas": [
+        "Plan de campaña, guiones, decisiones diarias con su regla y registro"
+      ],
+      "fuentes": [
+        "Guía completa de anuncios en Meta para información y coaching, capturada el 2026-12-18"
       ]
     }
   ]

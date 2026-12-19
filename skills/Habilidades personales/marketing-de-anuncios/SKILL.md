@@ -73,6 +73,7 @@ Fase y diagnóstico → entregable listo para usar → métrica y plazo → qué
 - `references/detalle-3-numeros-y-diagnostico.md`: economía en tres partes, LTV/CAC, atribución, entropía, restricciones, procedimiento de diagnóstico.
 - `references/detalle-4-ia-como-multiplicador.md`: IA, cliente sintético, niveles, límites.
 - Para mejorar el modelo y los números (precio frente a cierre, LTV/CAC por pasos con personas, recuperar el costo en 30 días): `mejorar-modelo-de-negocio`. Para la conversación de venta: `agente-calificador-de-leads`, `agente-cerrador-de-ventas` y `agente-de-seguimiento-y-reactivacion`. Para contenido orgánico educativo: `agente-de-contenido-educativo`.
+- Para operar anuncios en Meta (eventos, píxel, ángulos, escalado): `operar-anuncios-en-meta`.
 - `references/ampliaciones.md`: aportes nuevos que se suman a esta skill.
 
 ## Ampliar esta skill con información nueva

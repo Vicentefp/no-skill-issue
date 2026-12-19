@@ -57,3 +57,14 @@
 - La regla 9 de `[R]` se enuncia al final del capítulo 12 en el orden del video, no como regla numerada.
 - Del video `[P]`: no hay metodología para elegir entre ejes de posicionamiento; el orden de preferencia de la skill es un `[complemento]`.
 - Del video `[E]`: el proceso «conversación de un par de días» se simula con preguntas en cadena `[complemento]`.
+
+## Ampliación 2026-12-18 · ranking de seis embudos (youtube.com/watch?v=GadSZVDjn5M)
+| Cap. | Tema | Minuto | Dónde está |
+|---|---|---|---|
+| 1 | Introducción | 0:00 | fuentes |
+| 2 | Embudo de llamada | 0:20 | detalle-6 §1 |
+| 3 | Seminario web | 2:14 | detalle-6 §1 |
+| 4 | Desafío | 4:37 | detalle-6 §1 |
+| 5 | Perfil con mensajes directos | 7:48 | detalle-6 §1 |
+| 6 | Comunidad gratuita | 10:08 | detalle-6 §1 |
+| 7 | De bajo a alto precio | 12:04 | detalle-6 §1 |
