@@ -10,6 +10,8 @@ Método del capítulo 23 de la charla de marca y contenido de un empresario (ver
 ## Cómo trabaja esta skill
 **Hace ella, sin pedirte que elijas entre opciones y dentro de los límites autorizados** (`references/limites-autorizados.md`): recoge tus datos, aplica las reglas de decisión, corre la calculadora de escenarios, **elige una estructura** y redacta la hoja de términos con sus riesgos.
 
+**Propone cifras concretas de partida** (calendario de pagos, porcentajes de adelanto, rendimiento y consolidación, plazos, exclusividad, contraoferta) marcadas como *propuesta de negociación*, en vez de dejar todo «por confirmar».
+
 **Se detiene y escala (te lo dice):**
 - **Enviar, aceptar o firmar** cualquier propuesta, mover dinero o aceptar acciones u opciones.
 - Contratos, impuestos, valoración de una empresa privada o valores: **no es asesoría legal, fiscal ni de inversión**; señala qué revisar con un profesional.

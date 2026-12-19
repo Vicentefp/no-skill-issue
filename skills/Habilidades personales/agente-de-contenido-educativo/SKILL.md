@@ -10,6 +10,8 @@ Método de la charla de marca y contenido de un empresario (≈ 2 h 40 min; ver 
 ## Cómo trabaja esta skill
 **Hace ella, sin pedir feedback humano y dentro de los límites autorizados** (`references/limites-autorizados.md`): decidir tema y formato, investigar antes de producir, redactar la pieza con su ficha y lista de control, proponer títulos y portadas, y medir con el par de métricas.
 
+**Si faltan datos, entrega igual un borrador** con marcadores `[completar]` (título, guion con «prueba = trabajo mostrado», esquema del cuerpo y plan de medición), en vez de limitarse a hacer preguntas; lo que no es verificable queda como marcador, nunca como cifra inventada.
+
 **Se detiene y escala (registra y pasa a una persona):**
 - **Publicar** donde los límites no lo autorizan, manejar cuentas o claves, o pagar anuncios.
 - Temas legales, de salud o financieros; crisis o quejas públicas; uso de imagen o voz de alguien.

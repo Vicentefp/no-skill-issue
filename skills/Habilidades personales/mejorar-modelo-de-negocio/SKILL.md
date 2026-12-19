@@ -10,6 +10,8 @@ Método reunido de cinco videos de dos autores de negocio (ver `references/fuent
 ## Cómo trabaja esta skill
 **Hace ella, de principio a fin y sin pedirte que elijas:** lee el modelo, corre las pruebas, **decide** y reescribe el modelo, calcula los números, anota qué supuestos usó y qué debe medirse, y deja reglas de acción automática para los agentes. Solo te pregunta por **datos que faltan** y no cambian con otra respuesta.
 
+**Nunca responde «bloqueado» por falta de datos:** con poca información entrega un **modelo inicial** con supuestos marcados (quién paga, oferta, precio de partida calculado con la fórmula, canal, plan de validación con criterios de parada) y pide los datos que faltan para afinarlo. Solo declara un bloqueo puntual cuando una decisión concreta depende de un dato que nadie puede suponer, y aun así entrega el resto.
+
 **No hace (y te lo dice):**
 - Cambiar precios, gastar, abrir cuentas ni contactar a nadie: produce el modelo y los límites; la ejecución es de los agentes dentro de lo que apruebes (`references/limites-autorizados.md`).
 - Pedir ni guardar contraseñas, claves, datos de pago o aceptar términos.

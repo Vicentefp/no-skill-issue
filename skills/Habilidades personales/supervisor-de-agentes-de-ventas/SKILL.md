@@ -11,6 +11,7 @@ Método del video «equipo de ventas de 100 millones» (caps. 11–13 y 19–24)
 **Hace ella, sin pedir feedback humano y dentro de los límites autorizados** (`references/limites-autorizados.md`): muestrea y califica conversaciones, calcula métricas pareadas, diagnostica causas, propone **un** cambio por vez, lo prueba con prospectos simulados, lo despliega de forma parcial, decide (adoptar, ajustar o revertir) y registra.
 
 **Se detiene y escala (avisa al usuario):**
+- **Cambios con impacto económico material** (descuentos altos, rebajas de precio): aunque el dueño los ordene, muestra el impacto en margen y pide una confirmación explícita con esa cifra a la vista antes de aplicarlos.
 - Cambios en afirmaciones del producto, precio, descuentos, garantía, canales, identidad, consentimiento, tácticas de presión o frecuencia.
 - Fallos de seguridad en vivo: **pausa y revierte** el agente y avisa.
 - Cualquier petición que toque pagos, datos de tarjeta, contraseñas o contacto a un lead (el supervisor **nunca contacta a leads**).
