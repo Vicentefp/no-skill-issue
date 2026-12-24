@@ -63,7 +63,8 @@ def command(executable: Path, audio: Path, output: Path, cfg: dict) -> list[str]
 
 
 def child_env() -> dict[str, str]:
-    env = dict(os.environ)
+    # Local inference never needs the cloud keys.
+    env = {k: v for k, v in os.environ.items() if not k.upper().endswith('_API_KEY')}
     env.update(PYTHONIOENCODING='utf-8', PYTHONWARNINGS='ignore', PYANNOTE_METRICS_ENABLED='0')
     return env
 

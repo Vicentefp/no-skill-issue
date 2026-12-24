@@ -248,15 +248,9 @@ def _ensure_uv():
             raise SystemExit('WhisperX setup needs uv. Install Homebrew from https://brew.sh, then rerun setup.')
         _install_step(['brew', 'install', 'uv'], 'Install uv')
     elif system == 'Windows':
-        _install_step(['powershell', '-NoProfile', '-ExecutionPolicy', 'ByPass', '-c', 'irm https://astral.sh/uv/install.ps1 | iex'], 'Install uv')
-    elif system == 'Linux':
-        # Fetch first: a failed curl must not be hidden by a successful empty sh.
-        with tempfile.TemporaryDirectory(prefix='watch-uv-') as temporary:
-            script = Path(temporary) / 'install.sh'
-            _install_step(['curl', '-LsSf', 'https://astral.sh/uv/install.sh', '-o', script], 'Download uv installer')
-            _install_step(['sh', script], 'Install uv')
+        _install_step(['winget', 'install', '--id', 'astral-sh.uv', '--exact'], 'Install uv')
     else:
-        raise SystemExit('Install uv from https://docs.astral.sh/uv/ before retrying WhisperX setup.')
+        raise SystemExit('Install uv with a package manager (for example: pipx install uv), then rerun setup.')
     installed = _which('uv')
     if installed or fallback.is_file():
         return installed or str(fallback)

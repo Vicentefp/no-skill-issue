@@ -6,6 +6,7 @@ Entrada: {"base": {"potenciales": 500, "cierre": 0.20, "precio": 5000},
 Cualquier motor extra numérico se multiplica igual (p. ej. "retencion_meses").
 """
 import json
+import math
 import sys
 
 
@@ -18,8 +19,7 @@ def calcular(d):
         if b[k] <= 0:
             raise ValueError(f"{k} base debe ser > 0")
         mult[k] = round(o[k] / b[k], 3)
-    producto = lambda xs: __import__("math").prod(xs)
-    ing_base, ing_obj = producto(b.values()), producto(o.values())
+    ing_base, ing_obj = math.prod(b.values()), math.prod(o.values())
     return {"multiplicadores": mult, "base": round(ing_base, 2), "objetivo": round(ing_obj, 2),
             "aumento_total": round(ing_obj / ing_base, 2)}
 

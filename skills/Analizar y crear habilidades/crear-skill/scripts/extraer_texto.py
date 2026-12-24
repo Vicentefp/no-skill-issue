@@ -75,6 +75,9 @@ def main() -> int:
         print(__doc__)
         return 2
     url, dest = sys.argv[1], sys.argv[2]
+    if not url.lower().startswith(("http://", "https://")):  # urllib también abriría file://
+        print("ERROR: solo se admiten direcciones http:// o https://", file=sys.stderr)
+        return 2
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; text-extractor)"})
     with urllib.request.urlopen(req, timeout=60) as resp:
         charset = resp.headers.get_content_charset() or "utf-8"

@@ -7,7 +7,7 @@ It works across every format: talking head, demo, unboxing, before/after, tutori
 ## Install
 
 ```
-npx skills add vyralcontent/content-skills --skill viral-short-form
+npx skills@1.12.2 add vyralcontent/content-skills --skill viral-short-form
 ```
 
 Works in Claude, Cursor, and any agent that supports the [SKILL.md standard](https://agentskills.io).

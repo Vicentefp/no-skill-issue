@@ -1,8 +1,8 @@
 ---
 name: agent-desktop
-tags: computer-use, desktop-automation, accessibility, ai-agent, gui-automation, cli
-requirements:
-  - agent-desktop
+compatibility: Requires the agent-desktop CLI
+metadata:
+  tags: computer-use, desktop-automation, accessibility, ai-agent, gui-automation, cli
 description: >
   Operate desktop applications on macOS, Windows and Linux through native accessibility trees,
   using the agent-desktop CLI. Use when an AI agent must see or act on a desktop GUI:

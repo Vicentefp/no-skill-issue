@@ -20,7 +20,7 @@ Si queda un vacío y la búsqueda externa no se pidió, ofrece una sola elecció
 
 Con autorización, consulta [skills.sh](https://skills.sh/) y revisa el repositorio original. Usa términos genéricos del dominio y de la acción, por ejemplo `customer research` o `competitor analysis`. Si hay pocos resultados, prueba sinónimos y filtra por autor cuando corresponda. Mantén fuera de las búsquedas transcripciones, nombres privados, rutas, secretos y datos del negocio.
 
-Si la CLI de Skills está disponible y su uso está autorizado, admite `npx skills find <consulta>` y el filtro `--owner <autor>`. Si npx requiere descargar o ejecutar un paquete nuevo, usa el sitio web o pide permiso antes de hacerlo. Una consulta no autoriza instalar ni actualizar paquetes.
+Si la CLI de Skills está disponible y su uso está autorizado, admite `npx skills@1.12.2 find <consulta>` y el filtro `--owner <autor>`. Si npx requiere descargar o ejecutar un paquete nuevo, usa el sitio web o pide permiso antes de hacerlo. Una consulta no autoriza instalar ni actualizar paquetes.
 
 ## 3. Verificar y presentar
 
@@ -32,4 +32,4 @@ Si la CLI de Skills está disponible y su uso está autorizado, admite `npx skil
 
 Si el usuario aprueba adaptar o incorporar una opción, entrega a `C:/Users/vicen/.agents/skills/crear-skill/SKILL.md` el origen, la versión revisada, los permisos de uso, la diferencia que se quiere cubrir y la decisión ya tomada. Respeta licencias y atribuciones. Aplica la comprobación de duplicados, los dos destinos y el único índice. Si la licencia impide copiarla, conserva solo la recomendación y ofrece una implementación propia.
 
-Si pide expresamente una instalación mediante la CLI, verifica con él el paquete concreto y el alcance antes de usar `npx skills add <autor/repositorio@skill>`, salvo que ya lo haya indicado. Evita instalaciones globales, actualizaciones masivas y confirmaciones automáticas no solicitadas. Comprueba qué se instaló y dónde. No presentes la instalación como verificada en otros entornos sin comprobarlo.
+Si pide expresamente una instalación mediante la CLI, verifica con él el paquete concreto y el alcance antes de usar `npx skills@1.12.2 add <autor/repositorio@skill>`, salvo que ya lo haya indicado. Evita instalaciones globales, actualizaciones masivas y confirmaciones automáticas no solicitadas. Comprueba qué se instaló y dónde. No presentes la instalación como verificada en otros entornos sin comprobarlo.

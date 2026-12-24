@@ -100,23 +100,17 @@ def load_api_key(preferred: str | None = None) -> tuple[str | None, str | None]:
             continue
         value = os.environ.get(name, '').strip()
         if not value:
-            for path in (CONFIG_FILE, Path.cwd() / '.env'):
-                value = read_env_file(path).get(name, '').strip()
-                if value:
-                    break
+            value = read_env_file().get(name, '').strip()
         if value:
             return backend, value
     return None, None
 
 
 def load_gemini_key() -> str | None:
-    """Environment, then the user config, then a project .env; never logged."""
+    """Environment, then the user config; never a project .env, never logged."""
     value = os.environ.get('GEMINI_API_KEY', '').strip()
     if not value:
-        for path in (CONFIG_FILE, Path.cwd() / '.env'):
-            value = read_env_file(path).get('GEMINI_API_KEY', '').strip()
-            if value:
-                break
+        value = read_env_file().get('GEMINI_API_KEY', '').strip()
     return value or None
 
 
