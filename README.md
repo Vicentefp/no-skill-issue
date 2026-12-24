@@ -85,7 +85,7 @@ Actualiza con `git pull`. Hermes puede modificar las skills de esa carpeta si se
 
 ## Fuentes y licencias
 
-Tres skills adaptan proyectos de otros autores y conservan su licencia:
+El contenido propio de este repositorio usa la [licencia MIT](LICENSE). Tres skills adaptan proyectos de otros autores y conservan su licencia:
 
 - `ver-video`: [bradautomates/claude-video](https://github.com/bradautomates/claude-video), MIT. Los scripts son en su mayoría del original.
 - `find-skills`: [vercel-labs/skills](https://github.com/vercel-labs/skills), MIT. Traducida y modificada.
