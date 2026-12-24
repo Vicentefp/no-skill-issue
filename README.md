@@ -53,14 +53,14 @@ Personalizar > Plugins > Add > Add marketplace, pega `Vicentefp/no-skill-issue` 
 
 ```
 claude plugin marketplace add Vicentefp/no-skill-issue
-claude plugin install no-skill-issue@no-skill-issue
+claude plugin install no-skill-issue@vicente-figueroa
 ```
 
 ## Codex
 
 ```
 codex plugin marketplace add Vicentefp/no-skill-issue
-codex plugin add no-skill-issue@no-skill-issue
+codex plugin add no-skill-issue@vicente-figueroa
 ```
 
 ## Cursor
