@@ -6,7 +6,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/ver-video/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/ver-video/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/ver-video/SKILL.md",
       "objetivo": "Analizar videos en modo inteligente y comprobar si se puede repetir lo enseñado.",
       "capacidades": [
         "Extraer subtítulos o transcribir audio",
@@ -24,7 +24,8 @@
         "Procedimientos y vacíos para analizar-transcripciones cuando se solicite"
       ],
       "fuentes": [
-        "Modo inteligente aprobado por el usuario el 18 de diciembre de 2026"
+        "Modo inteligente aprobado por el usuario el 18 de diciembre de 2026",
+        "Adaptada de https://github.com/bradautomates/claude-video (MIT)"
       ],
       "categoria": "Analizar y crear habilidades"
     },
@@ -34,7 +35,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/crear-skill/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-skill/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/crear-skill/SKILL.md",
       "objetivo": "Crear, mejorar, evaluar y empaquetar skills, con una sola entrada por skill y dos copias verificadas.",
       "nombres_anteriores": [
         "skill-creator"
@@ -74,7 +75,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/analizar-transcripciones/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/analizar-transcripciones/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/analizar-transcripciones/SKILL.md",
       "objetivo": "Cruzar transcripciones y recomendar en el chat una sola solución útil, dando prioridad a las skills existentes.",
       "capacidades": [
         "Extraer procedimientos con evidencia",
@@ -104,7 +105,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/find-skills/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/find-skills/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/find-skills/SKILL.md",
       "objetivo": "Encontrar soluciones locales o públicas y comparar su utilidad antes de crear otra skill.",
       "capacidades": [
         "Buscar coincidencias por objetivo, entradas y resultado",
@@ -120,7 +121,8 @@
         "Recomendación en el chat con coincidencias, diferencias y fuentes"
       ],
       "fuentes": [
-        "Versión local original de find-skills, conservada en Git en 185f134"
+        "Versión local original de find-skills, conservada en Git en 185f134",
+        "Adaptada de https://github.com/vercel-labs/skills (MIT)"
       ],
       "categoria": "Analizar y crear habilidades"
     },
@@ -130,7 +132,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/vender-ofertas-alto-valor/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/vender-ofertas-alto-valor/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/vender-ofertas-alto-valor/SKILL.md",
       "objetivo": "Diagnosticar el cuello de botella de ventas de un negocio de alto valor (servicio, programa o producto) y producir el entregable de esa etapa.",
       "capacidades": [
         "Investigación de mercado y documentos de contexto para IA",
@@ -174,7 +176,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/investigar-mercado-con-ia/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/investigar-mercado-con-ia/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/investigar-mercado-con-ia/SKILL.md",
       "objetivo": "Montar un sistema de marketing con agentes de IA que aprende de las señales reales del negocio.",
       "capacidades": [
         "Estructura de memoria de marketing (Growth OS)",
@@ -205,7 +207,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/agente-ia-soporte-clientes/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-ia-soporte-clientes/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/agente-ia-soporte-clientes/SKILL.md",
       "objetivo": "Construir y desplegar de punta a punta un agente de soporte con IA (correo primero, otros canales después), deteniéndose solo para cuentas, claves, pagos y consentimientos.",
       "capacidades": [
         "Proyecto FastAPI y acceso a Gmail API",
@@ -239,7 +241,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/crear-app-web-con-cobros/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/crear-app-web-con-cobros/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/crear-app-web-con-cobros/SKILL.md",
       "objetivo": "Llevar una app web (con IA o sin ella) hasta estar en línea y cobrando, deteniéndose solo para cuentas, claves, facturación y tarjeta.",
       "capacidades": [
         "Valor y pantallas en un constructor de IA",
@@ -272,7 +274,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/construir-marca-personal/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/construir-marca-personal/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/construir-marca-personal/SKILL.md",
       "objetivo": "Construir una marca personal o de negocio de forma intencional, desde definirla y posicionarla hasta el contenido, el equipo y la monetización.",
       "capacidades": [
         "Resultado deseado, asociaciones y posicionamiento",
@@ -304,7 +306,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/marketing-de-anuncios/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/marketing-de-anuncios/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/marketing-de-anuncios/SKILL.md",
       "objetivo": "Planear y mejorar marketing con anuncios pagados: segmento y contraste, investigación del cliente, ganchos, pruebas, economía (CAC, LTV) y diagnóstico del embudo.",
       "capacidades": [
         "Contraste, sofisticación y segmento en mercado probado",
@@ -338,7 +340,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/mejorar-modelo-de-negocio/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/mejorar-modelo-de-negocio/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/mejorar-modelo-de-negocio/SKILL.md",
       "objetivo": "Mejorar un modelo de negocio hasta que sea una buena idea: valor único, posicionamiento, cinco ventajas y reglas de números, con decisiones tomadas y límites para agentes autónomos.",
       "capacidades": [
         "Pruebas de estrategia: opuestos, cómo y sin juicios de valor",
@@ -368,7 +370,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/agente-cerrador-de-ventas/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-cerrador-de-ventas/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/agente-cerrador-de-ventas/SKILL.md",
       "objetivo": "Conducir una venta de principio a fin con un agente de IA: guion, objeciones, ciclo de cierre, reserva de siguiente paso y referidos, con guardarraíles y autoauditoría.",
       "capacidades": [
         "Marco previo y guion en cuatro etapas",
@@ -397,7 +399,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/agente-calificador-de-leads/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-calificador-de-leads/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/agente-calificador-de-leads/SKILL.md",
       "objetivo": "Atender cada lead nuevo con un agente de IA: respuesta rápida, validación, descubrimiento, calificación BANT, reserva de cita y nota de traspaso al cerrador, con diagnóstico del embudo.",
       "capacidades": [
         "Respuesta en menos de 60 segundos y validación del lead",
@@ -427,7 +429,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/agente-de-seguimiento-y-reactivacion/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-de-seguimiento-y-reactivacion/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/agente-de-seguimiento-y-reactivacion/SKILL.md",
       "objetivo": "Dar seguimiento a los leads con un agente de IA: confirmar y adelantar citas, recuperar ausencias, mantener BAM FAM, reactivar el pipeline con una escalera de valor y barrer la lista.",
       "capacidades": [
         "Prioridad de la lista de trabajo",
@@ -457,7 +459,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/supervisor-de-agentes-de-ventas/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/supervisor-de-agentes-de-ventas/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/supervisor-de-agentes-de-ventas/SKILL.md",
       "objetivo": "Supervisar a un equipo de agentes de ventas de IA: auditar conversaciones, medir con métricas pareadas, hallar la causa raíz y mejorar el playbook con cambios controlados, pruebas y reversión.",
       "capacidades": [
         "Muestreo y tarjeta de puntuación por etapa con evidencia",
@@ -487,7 +489,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/agente-de-contenido-educativo/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/agente-de-contenido-educativo/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/agente-de-contenido-educativo/SKILL.md",
       "objetivo": "Producir contenido educativo que atraiga al cliente ideal: tema estrecho, título claro, introducción con prueba-promesa-plan, influencia SPCL y medición con métricas pareadas.",
       "capacidades": [
         "Elegir educación frente a entretenimiento y un solo cliente ideal",
@@ -517,7 +519,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/estructurar-acuerdos-de-monetizacion/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/estructurar-acuerdos-de-monetizacion/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/estructurar-acuerdos-de-monetizacion/SKILL.md",
       "objetivo": "Elegir y redactar la estructura de un acuerdo para monetizar una audiencia o asociarse con quien la tiene: afiliados, patrocinio, sociedad con capital o marca propia, con escenarios y hoja de términos.",
       "capacidades": [
         "Cuatro formas de monetizar y su continuo de riesgo y valor",
@@ -546,7 +548,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/priorizar-y-planificar-crecimiento/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/priorizar-y-planificar-crecimiento/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/priorizar-y-planificar-crecimiento/SKILL.md",
       "objetivo": "Decidir cada semana en qué enfocar el negocio: 80/20 anidado, motores de la meta, restricción única, asientos clave, reasignación del 10 % y decisión con 40-70 % de información.",
       "capacidades": [
         "80/20 en varios niveles hasta algo accionable",
@@ -576,7 +578,7 @@
       "ubicacion": "local",
       "entorno": "multientorno",
       "ruta": "skills/operar-anuncios-en-meta/SKILL.md",
-      "ruta_compartida": "C:/Users/vicen/.agents/skills/operar-anuncios-en-meta/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/operar-anuncios-en-meta/SKILL.md",
       "objetivo": "Planificar y operar anuncios de pago en Meta para ofertas de información, coaching y servicios: eventos y píxel, ángulos y guiones, y reglas de escalado dentro de límites autorizados.",
       "capacidades": [
         "Diseño de eventos y cuidado de datos del píxel",
