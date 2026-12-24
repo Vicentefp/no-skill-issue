@@ -14,7 +14,7 @@ Son de otros autores y no vienen incluidos: instala cada uno desde su repositori
 | [brag](https://github.com/latent-spaces/brag) | Video corto de lanzamiento de un proyecto o una web | `claude plugin marketplace add latent-spaces/brag`<br>`claude plugin install brag@brag` |
 | [codex](https://github.com/openai/codex-plugin-cc) | Delega tareas y revisiones de código a Codex | `claude plugin marketplace add openai/codex-plugin-cc`<br>`claude plugin install codex@openai-codex` |
 | [instagram-agent](https://github.com/Jakeschincariol/instagram-agent-skill) | 13 skills `ig-*` para Instagram | `claude plugin marketplace add Jakeschincariol/instagram-agent-skill`<br>`claude plugin install instagram-agent@instagram-agent-skill` |
-| [antislop](https://github.com/miqdadbadjuber/anti-slop) | 6 skills `antislop*` contra código, textos y diseños genéricos | `claude plugin marketplace add miqdadbadjuber/anti-slop`<br>`claude plugin install antislop@anti-slop` |
+| [antislop](https://github.com/miqdadbadjuber/anti-slop) | 7 skills `antislop*` contra código, textos y diseños genéricos (incluye un conector local de contraste) | `claude plugin marketplace add miqdadbadjuber/anti-slop`<br>`claude plugin install antislop@anti-slop` |
 | [humanizer](https://github.com/blader/humanizer) | Quita señales de texto escrito por IA | `claude plugin marketplace add blader/humanizer`<br>`claude plugin install humanizer@humanizer` |
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Lee YouTube, GitHub y otras plataformas (necesita su programa) | `claude plugin marketplace add Panniantong/Agent-Reach`<br>`claude plugin install agent-reach@agent-reach` |
 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Pautas para programar con cuidado | `claude plugin marketplace add multica-ai/andrej-karpathy-skills`<br>`claude plugin install andrej-karpathy-skills@karpathy-skills` |
@@ -23,7 +23,7 @@ Son de otros autores y no vienen incluidos: instala cada uno desde su repositori
 
 | Skills | Para qué sirve | Instalar |
 |---|---|---|
-| [viral-*](https://github.com/vyralcontent/content-skills) | 7 skills de video corto para TikTok, Reels y Shorts | `npx skills@1.12.2 add vyralcontent/content-skills --skill "*" -g -a claude-code` |
+| [viral-*](https://github.com/vyralcontent/content-skills) | 7 skills de video corto para TikTok, Reels y Shorts (mencionan un producto de pago del autor) | `npx skills@1.12.2 add vyralcontent/content-skills --skill "*" -g -a claude-code` |
 | [agent-desktop](https://github.com/vercel-labs/agent-desktop) | Maneja programas de escritorio (necesita `npm i -g agent-desktop`) | `npx skills@1.12.2 add vercel-labs/agent-desktop --skill agent-desktop -g -a claude-code` |
 | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Crea clientes de la API de un sitio (necesita `uv tool install reverse-api-engineer`) | `npx skills@1.12.2 add kalil0321/reverse-api-engineer --skill reverse-api-engineer -g -a claude-code` |
 
