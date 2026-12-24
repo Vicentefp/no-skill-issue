@@ -580,6 +580,501 @@
       "fuentes": [
         "Guía completa de anuncios en Meta para información y coaching, capturada el 2026-12-18"
       ]
+    },
+    {
+      "id": "SK-021",
+      "nombre": "agent-reach",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agent-reach/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agent-reach/SKILL.md",
+      "objetivo": "Buscar y leer contenido de plataformas (GitHub, YouTube, Bilibili, web y otras) en modo solo lectura.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/Panniantong/Agent-Reach"
+      ]
+    },
+    {
+      "id": "SK-022",
+      "nombre": "reverse-api-engineer",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/reverse-api-engineer/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/reverse-api-engineer/SKILL.md",
+      "objetivo": "Convertir la API HTTP privada de un sitio en un cliente ejecutable con la CLI reverse-api-engineer.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/kalil0321/reverse-api-engineer"
+      ]
+    },
+    {
+      "id": "SK-023",
+      "nombre": "brag",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/brag/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/plugins/cache/brag/brag/0.6.0/skills/brag/SKILL.md",
+      "objetivo": "Crear un video corto de lanzamiento del proyecto actual con Hyperframes.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/latent-spaces/brag (0.6.0)"
+      ]
+    },
+    {
+      "id": "SK-024",
+      "nombre": "brag-slim",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/brag-slim/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/plugins/cache/brag/brag/0.6.0/skills/brag-slim/SKILL.md",
+      "objetivo": "Crear un video corto de lanzamiento desde un proyecto o una URL, sin recursos incluidos.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/latent-spaces/brag (0.6.0)"
+      ]
+    },
+    {
+      "id": "SK-025",
+      "nombre": "agent-desktop",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/agent-desktop/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/agent-desktop/SKILL.md",
+      "objetivo": "Operar aplicaciones de escritorio mediante la CLI agent-desktop.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/vercel-labs/agent-desktop"
+      ]
+    },
+    {
+      "id": "SK-026",
+      "nombre": "humanizer",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/humanizer/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.agents/skills/humanizer/SKILL.md",
+      "objetivo": "Reescribir textos para quitar rasgos de escritura de IA sin cambiar lo que dicen.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/blader/humanizer"
+      ]
+    },
+    {
+      "id": "SK-027",
+      "nombre": "karpathy-guidelines",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/karpathy-guidelines/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.codex/skills/karpathy-guidelines/SKILL.md",
+      "objetivo": "Reducir errores comunes de los modelos al escribir, revisar o refactorizar código.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Licencia MIT; copia instalada en Codex"
+      ]
+    },
+    {
+      "id": "SK-028",
+      "nombre": "antislop",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop/SKILL.md",
+      "objetivo": "Aplicar las reglas base contra resultados genéricos de IA.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-029",
+      "nombre": "antislop-code",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop-code/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop-code/SKILL.md",
+      "objetivo": "Quitar comentarios genéricos de IA sin tocar el código.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-030",
+      "nombre": "antislop-copywriting",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop-copywriting/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop-copywriting/SKILL.md",
+      "objetivo": "Escribir y editar textos sin patrones típicos de IA.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-031",
+      "nombre": "antislop-human",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop-human/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop-human/SKILL.md",
+      "objetivo": "Revisar accesibilidad: contraste, teclado, foco y estados.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-032",
+      "nombre": "antislop-layoutmobile",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop-layoutmobile/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop-layoutmobile/SKILL.md",
+      "objetivo": "Adaptar diseños entre móvil y escritorio.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-033",
+      "nombre": "antislop-ui",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/antislop-ui/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/antislop-ui/SKILL.md",
+      "objetivo": "Cuidar color, composición, componentes, movimiento y rendimiento de interfaces.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "https://github.com/miqdadbadjuber/anti-slop"
+      ]
+    },
+    {
+      "id": "SK-034",
+      "nombre": "ig-audit",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-audit/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-audit/SKILL.md",
+      "objetivo": "Analizar qué publicaciones de Instagram funcionaron, por qué y qué dejar de hacer.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-035",
+      "nombre": "ig-caption",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-caption/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-caption/SKILL.md",
+      "objetivo": "Escribir y revisar descripciones de Instagram, con llamada a la acción y hashtags.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-036",
+      "nombre": "ig-carousel",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-carousel/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-carousel/SKILL.md",
+      "objetivo": "Crear carruseles de Instagram: portada, texto por lámina y archivos.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-037",
+      "nombre": "ig-comment",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-comment/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-comment/SKILL.md",
+      "objetivo": "Escribir comentarios naturales en publicaciones de otras cuentas.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-038",
+      "nombre": "ig-dm",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-dm/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-dm/SKILL.md",
+      "objetivo": "Escribir mensajes directos de Instagram y sus seguimientos.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-039",
+      "nombre": "ig-human",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-human/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-human/SKILL.md",
+      "objetivo": "Quitar rasgos de IA de un borrador y puntuarlo antes de publicar.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-040",
+      "nombre": "ig-plan",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-plan/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-plan/SKILL.md",
+      "objetivo": "Planificar la semana en Instagram: temas, formatos, horarios e interacción.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-041",
+      "nombre": "ig-profile",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-profile/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-profile/SKILL.md",
+      "objetivo": "Puntuar un perfil de Instagram y reescribir sus partes débiles.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-042",
+      "nombre": "ig-reel",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-reel/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-reel/SKILL.md",
+      "objetivo": "Escribir un Reel desde una idea: gancho, guion, texto en pantalla y tiempos.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-043",
+      "nombre": "ig-reply",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-reply/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-reply/SKILL.md",
+      "objetivo": "Priorizar y responder comentarios de publicaciones propias.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-044",
+      "nombre": "ig-repurpose",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-repurpose/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-repurpose/SKILL.md",
+      "objetivo": "Convertir un contenido largo en una semana de reels y carruseles.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-045",
+      "nombre": "ig-story",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-story/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-story/SKILL.md",
+      "objetivo": "Escribir la secuencia diaria de historias de Instagram.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-046",
+      "nombre": "ig-viral",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/ig-viral/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/ig-viral/SKILL.md",
+      "objetivo": "Encontrar reels que destacan en un nicho y crear un archivo de referencias.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección ig-* (Instagram), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-047",
+      "nombre": "viral-captions-and-ctas",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-captions-and-ctas/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-captions-and-ctas/SKILL.md",
+      "objetivo": "Escribir descripciones, texto en pantalla y llamadas a la acción para video corto.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-048",
+      "nombre": "viral-hooks",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-hooks/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-hooks/SKILL.md",
+      "objetivo": "Escribir y criticar ganchos para los primeros segundos de un video corto.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-049",
+      "nombre": "viral-instagram-reels",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-instagram-reels/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-instagram-reels/SKILL.md",
+      "objetivo": "Planificar, escribir y diagnosticar Reels de Instagram.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-050",
+      "nombre": "viral-short-form",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-short-form/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-short-form/SKILL.md",
+      "objetivo": "Idear y escribir contenido corto para TikTok, Reels y Shorts.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-051",
+      "nombre": "viral-short-form-ideas",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-short-form-ideas/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-short-form-ideas/SKILL.md",
+      "objetivo": "Generar ideas de video corto con pilares y matrices de contenido.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-052",
+      "nombre": "viral-tiktok-content",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-tiktok-content/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-tiktok-content/SKILL.md",
+      "objetivo": "Escribir ideas, ganchos y guiones para TikTok.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
+    },
+    {
+      "id": "SK-053",
+      "nombre": "viral-youtube-shorts",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/Habilidades personales/viral-youtube-shorts/SKILL.md",
+      "ruta_compartida": "C:/Users/vicen/.claude/skills/viral-youtube-shorts/SKILL.md",
+      "objetivo": "Escribir y diagnosticar YouTube Shorts.",
+      "capacidades": [],
+      "entradas": [],
+      "salidas": [],
+      "fuentes": [
+        "Colección viral-* de Vyral (licencia MIT), instalada el 2026-12-23"
+      ]
     }
   ]
 }
