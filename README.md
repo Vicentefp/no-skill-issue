@@ -2,6 +2,55 @@
 
 19 skills en español en un solo plugin, `no-skill-issue`: negocio, ventas, contenido, análisis de videos y creación de skills.
 
+## Skills oficiales de Claude y ChatGPT
+
+Las publican Anthropic y OpenAI, y no se copian en este repositorio. Revisa primero si alguna ya resuelve lo que necesitas.
+
+### Claude
+
+Estas cuatro [vienen incluidas en la app](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Claude las usa solo cuando hacen falta, si tienes activada la ejecución de código y creación de archivos:
+
+| Skill | Para qué sirve |
+|---|---|
+| [docx](https://github.com/anthropics/skills/tree/main/skills/docx) | Crear y editar documentos de Word |
+| [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) | Crear, leer y corregir planillas de Excel y CSV |
+| [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) | Crear y editar presentaciones de PowerPoint |
+| [pdf](https://github.com/anthropics/skills/tree/main/skills/pdf) | Leer, crear, unir y dividir archivos PDF |
+
+Otras útiles del [repositorio oficial](https://github.com/anthropics/skills):
+
+| Skill | Para qué sirve |
+|---|---|
+| [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | Crear, mejorar y evaluar skills |
+| [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Diseñar interfaces web con identidad propia |
+| [web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) | Crear artifacts complejos con React y Tailwind |
+| [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) | Probar aplicaciones web locales con Playwright |
+| [mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) | Crear servidores MCP para conectar servicios |
+| [doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | Escribir propuestas y documentación paso a paso |
+| [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) | Crear pósteres y piezas visuales en PNG o PDF |
+| [theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) | Aplicar temas de color y tipografía a tus piezas |
+
+Para tenerlas en Claude Code (`document-skills` trae las cuatro de documentos y `example-skills` las demás):
+
+```
+claude plugin marketplace add anthropics/skills
+claude plugin install document-skills@anthropic-agent-skills
+claude plugin install example-skills@anthropic-agent-skills
+```
+
+### ChatGPT y Codex
+
+[ChatGPT incluye `skill-creator`](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) en los planes de trabajo y educación que admiten skills. Codex trae estas:
+
+| Skill | Para qué sirve |
+|---|---|
+| [skill-creator](https://github.com/openai/skills/tree/main/skills/.system/skill-creator) | Crear y actualizar skills |
+| [skill-installer](https://github.com/openai/skills/tree/main/skills/.system/skill-installer) | Instalar skills desde una lista o desde GitHub |
+| [imagegen](https://github.com/openai/skills/tree/main/skills/.system/imagegen) | Generar y editar imágenes |
+| [openai-docs](https://github.com/openai/skills/tree/main/skills/.system/openai-docs) | Consultar la documentación oficial de OpenAI |
+
+OpenAI ya no mantiene ese repositorio. Para buscar más, usa su [catálogo actual de plugins](https://github.com/openai/plugins).
+
 ## Complementos
 
 Son de otros autores y no vienen incluidos: instala cada uno desde su repositorio. En Claude web, usa Add > Add marketplace con el nombre del repositorio, solo para los de la primera tabla.
