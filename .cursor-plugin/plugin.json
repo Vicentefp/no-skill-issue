@@ -1,0 +1,11 @@
+{
+  "name": "biblioteca",
+  "description": "52 skills de negocio, ventas, contenido para redes, diseño, automatización y creación de skills.",
+  "author": {
+    "name": "vfigueroap"
+  },
+  "skills": [
+    "./skills/Analizar y crear habilidades",
+    "./skills/Habilidades personales"
+  ]
+}
