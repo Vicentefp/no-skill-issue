@@ -1,23 +1,23 @@
-# Biblioteca de Skills
+# no-skill-issue
 
-52 skills en un solo plugin, `biblioteca`.
+52 skills en un solo plugin, `no-skill-issue`.
 
 ## Claude (web y app)
 
-Personalizar > Plugins > Add > Add marketplace, pega `Vicentefp/biblioteca-de-skills` y agrega `biblioteca`. Si el repositorio es privado, conecta tu cuenta e instala la app de Claude para GitHub cuando lo pida.
+Personalizar > Plugins > Add > Add marketplace, pega `Vicentefp/no-skill-issue` y agrega `no-skill-issue`. Si el repositorio es privado, conecta tu cuenta e instala la app de Claude para GitHub cuando lo pida.
 
 ## Claude Code
 
 ```
-claude plugin marketplace add Vicentefp/biblioteca-de-skills
-claude plugin install biblioteca@biblioteca-de-skills
+claude plugin marketplace add Vicentefp/no-skill-issue
+claude plugin install no-skill-issue@no-skill-issue
 ```
 
 ## Codex
 
 ```
-codex plugin marketplace add Vicentefp/biblioteca-de-skills
-codex plugin add biblioteca@biblioteca-de-skills
+codex plugin marketplace add Vicentefp/no-skill-issue
+codex plugin add no-skill-issue@no-skill-issue
 ```
 
 ## Cursor
@@ -25,7 +25,7 @@ codex plugin add biblioteca@biblioteca-de-skills
 Customize > From GitHub Repository, y elige este repositorio. También puedes usar el instalador común, desde la carpeta de tu proyecto:
 
 ```
-npx skills@1.12.2 add Vicentefp/biblioteca-de-skills --agent cursor --skill "*"
+npx skills@1.12.2 add Vicentefp/no-skill-issue --agent cursor --skill "*"
 ```
 
 ## Hermes

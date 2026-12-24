@@ -1,5 +1,5 @@
 {
-  "name": "biblioteca-de-skills",
+  "name": "no-skill-issue",
   "owner": {
     "name": "Vicentefp"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "biblioteca",
+      "name": "no-skill-issue",
       "source": "./",
       "description": "52 skills de negocio, ventas, contenido para redes, diseño, automatización y creación de skills."
     }
