@@ -38,9 +38,12 @@ biblioteca. La recomendación queda en el chat, sin documentos adjuntos.
 
 Para usar una skill, el asistente abre su SKILL.md en
 C:\Users\vicen\.agents\skills\<nombre>\ (ruta_compartida).
-La biblioteca guarda la versión de Git por categoría (ruta). Las cuatro
-skills actuales están en «Analizar y crear habilidades». Se conserva la
-carpeta «Habilidades personales». Cada skill tiene una sola entrada.
+La biblioteca guarda la versión de Git en skills\<nombre>\ (ruta), porque
+Claude web exige esa estructura. La categoría queda en skills-index.json.
+Las skills de otros autores no se guardan aquí: están en «complementos» del
+índice y se instalan desde su repositorio (ver README.md).
+Al publicar un cambio, sube también «version» en los dos plugin.json.
+Cada skill tiene una sola entrada.
 Al aprobar un cambio, crear-skill comprueba las dos copias y
 registra la versión principal y el índice en un mismo commit local de Git.
 Las ediciones manuales fuera de ese flujo no se sincronizan solas.

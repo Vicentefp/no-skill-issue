@@ -1,11 +1,8 @@
 {
   "name": "no-skill-issue",
-  "description": "52 skills de negocio, ventas, contenido para redes, diseño, automatización y creación de skills.",
+  "version": "1.0.0",
+  "description": "19 skills de negocio, ventas, contenido, análisis de videos y creación de skills.",
   "author": {
     "name": "Vicentefp"
-  },
-  "skills": [
-    "./skills/Analizar y crear habilidades",
-    "./skills/Habilidades personales"
-  ]
+  }
 }

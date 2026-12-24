@@ -4,13 +4,13 @@
     "name": "Vicentefp"
   },
   "metadata": {
-    "description": "52 skills de negocio, ventas, contenido para redes, diseño, automatización y creación de skills."
+    "description": "19 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
   },
   "plugins": [
     {
       "name": "no-skill-issue",
       "source": "./",
-      "description": "52 skills de negocio, ventas, contenido para redes, diseño, automatización y creación de skills."
+      "description": "19 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
     }
   ]
 }
