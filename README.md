@@ -27,6 +27,15 @@ Son de otros autores y no vienen incluidos: instala cada uno desde su repositori
 | [agent-desktop](https://github.com/vercel-labs/agent-desktop) | Maneja programas de escritorio (necesita `npm i -g agent-desktop`) | `npx skills@1.12.2 add vercel-labs/agent-desktop --skill agent-desktop -g -a claude-code` |
 | [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Crea clientes de la API de un sitio (necesita `uv tool install reverse-api-engineer`) | `npx skills@1.12.2 add kalil0321/reverse-api-engineer --skill reverse-api-engineer -g -a claude-code` |
 
+### Programas
+
+No son skills: se instalan en un computador y no funcionan en Claude web.
+
+| Programa | Para qué sirve | Instalar |
+|---|---|---|
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Revisa la seguridad de una skill antes de instalarla | `uv tool install --python 3.13 skillspector` |
+| [Freefall](https://github.com/walidboulanouar/freefall) | Maneja el computador por voz (Windows y Linux en versión preliminar) | [Descargas oficiales](https://github.com/walidboulanouar/freefall/releases) |
+
 ### Investigación en IA
 
 [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) reúne 98 skills en 23 plugins (vLLM, DeepSpeed, LangChain y otros). Agrega el marketplace e instala solo la categoría que necesites, por ejemplo `rag`:
