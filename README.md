@@ -2,6 +2,16 @@
 
 52 skills en un solo plugin, `no-skill-issue`.
 
+## Otros plugins que uso
+
+Cada uno se instala desde su repositorio. Las skills de `brag` ya vienen incluidas aquí; instálalo aparte solo si quieres la versión de sus autores.
+
+| Plugin | Para qué sirve | Instalar en Claude Code |
+|---|---|---|
+| [ponytail](https://github.com/DietrichGebert/ponytail) | Hace que el agente resuelva cada tarea con el mínimo código necesario | `claude plugin marketplace add DietrichGebert/ponytail`<br>`claude plugin install ponytail@ponytail` |
+| [brag](https://github.com/latent-spaces/brag) | Crea un video corto de lanzamiento a partir de un proyecto o una web | `claude plugin marketplace add latent-spaces/brag`<br>`claude plugin install brag@brag` |
+| [codex](https://github.com/openai/codex-plugin-cc) | Delega tareas y revisiones de código a Codex desde Claude Code | `claude plugin marketplace add openai/codex-plugin-cc`<br>`claude plugin install codex@openai-codex` |
+
 ## Claude (web y app)
 
 Personalizar > Plugins > Add > Add marketplace, pega `Vicentefp/no-skill-issue` y agrega `no-skill-issue`. Si el repositorio es privado, conecta tu cuenta e instala la app de Claude para GitHub cuando lo pida.
