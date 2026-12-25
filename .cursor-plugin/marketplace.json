@@ -4,13 +4,13 @@
     "name": "Vicente Figueroa"
   },
   "metadata": {
-    "description": "19 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
+    "description": "22 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
   },
   "plugins": [
     {
       "name": "no-skill-issue",
       "source": "./",
-      "description": "19 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
+      "description": "22 skills de negocio, ventas, contenido, análisis de videos y creación de skills."
     }
   ]
 }

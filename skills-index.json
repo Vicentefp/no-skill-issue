@@ -601,6 +601,84 @@
         "Guía completa de anuncios en Meta para información y coaching, capturada el 2026-12-18"
       ],
       "categoria": "Habilidades personales"
+    },
+    {
+      "id": "SK-021",
+      "nombre": "evaluar-campanas-de-clipping",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/evaluar-campanas-de-clipping/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/evaluar-campanas-de-clipping/SKILL.md",
+      "objetivo": "Decidir si conviene entrar a una campaña de clipping que paga por vistas, sobre todo trabajando desde Chile.",
+      "capacidades": [
+        "Descarte por requisitos de audiencia, mínimo, tope y presupuesto restante",
+        "Calculadora de escenario bruto, neto y por hora",
+        "Cobro desde Chile y comisiones con documentación oficial",
+        "Prueba pequeña con criterio para parar"
+      ],
+      "entradas": [
+        "Ficha de la campaña",
+        "Vistas habituales, audiencia por país y horas por clip"
+      ],
+      "salidas": [
+        "Decisión: no conviene, faltan datos o probar en pequeño, con motivos y supuestos"
+      ],
+      "fuentes": [
+        "Cuatro videos sobre clipping capturados el 2026-12-25; método no validado",
+        "Documentación y precios oficiales de Whop"
+      ],
+      "categoria": "Habilidades personales"
+    },
+    {
+      "id": "SK-022",
+      "nombre": "producir-clip-desde-brief",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/producir-clip-desde-brief/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/producir-clip-desde-brief/SKILL.md",
+      "objetivo": "Convertir un video largo en un clip vertical que cumpla el brief, con control antes de publicar.",
+      "capacidades": [
+        "Revisión de permiso y reglas del brief",
+        "Elección de momentos y ganchos sin cambiar el sentido",
+        "Corte 9:16 con subtítulos y título mediante FFmpeg",
+        "Lista de control con estados comprobables"
+      ],
+      "entradas": [
+        "Video largo, subtítulos con tiempos y brief o autorización"
+      ],
+      "salidas": [
+        "Clip vertical, texto de publicación y lista de control"
+      ],
+      "fuentes": [
+        "Cinco videos sobre clipping capturados el 2026-12-25; método no validado"
+      ],
+      "categoria": "Habilidades personales"
+    },
+    {
+      "id": "SK-023",
+      "nombre": "proponer-servicio-de-clipping",
+      "ubicacion": "local",
+      "entorno": "multientorno",
+      "ruta": "skills/proponer-servicio-de-clipping/SKILL.md",
+      "ruta_compartida": "~/.agents/skills/proponer-servicio-de-clipping/SKILL.md",
+      "objetivo": "Preparar la propuesta de un servicio mensual de clipping sin prometer vistas.",
+      "capacidades": [
+        "Ajuste del cliente y diagnóstico con hechos",
+        "Entregables que se pueden contar o fechar",
+        "Capacidad en horas y precio por validar",
+        "Primer mes acotado y mensaje inicial"
+      ],
+      "entradas": [
+        "Contenido y necesidades del creador",
+        "Horas, valor hora, costos y pruebas reales"
+      ],
+      "salidas": [
+        "Propuesta de una página, cálculo interno y mensaje inicial"
+      ],
+      "fuentes": [
+        "Dos videos sobre clipping capturados el 2026-12-25; método no validado"
+      ],
+      "categoria": "Habilidades personales"
     }
   ],
   "complementos": [

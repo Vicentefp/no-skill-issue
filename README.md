@@ -1,6 +1,6 @@
 # no-skill-issue
 
-19 skills en español en un solo plugin, `no-skill-issue`: negocio, ventas, contenido, análisis de videos y creación de skills.
+22 skills en español en un solo plugin, `no-skill-issue`: negocio, ventas, contenido, análisis de videos y creación de skills.
 
 ## Skills oficiales de Claude y ChatGPT
 
@@ -140,6 +140,6 @@ El contenido propio de este repositorio usa la [licencia MIT](LICENSE). Tres ski
 - `find-skills`: [vercel-labs/skills](https://github.com/vercel-labs/skills), MIT. Traducida y modificada.
 - `crear-skill`: [skill-creator de Anthropic](https://github.com/anthropics/skills), Apache 2.0. Traducida y modificada.
 
-Las 15 skills de negocio, ventas y contenido son resúmenes y procedimientos redactados a partir de videos y cursos públicos o aportados por el autor del repositorio. No incluyen las transcripciones. Cada una cita su origen en `references/fuentes.md`. Este proyecto no está afiliado a los autores de esos materiales ni cuenta con su respaldo, y sus cifras no están verificadas. Si eres autor de alguna fuente y quieres corregir o retirar algo, abre un issue.
+Las 18 skills de negocio, ventas y contenido son resúmenes y procedimientos redactados a partir de videos y cursos públicos o aportados por el autor del repositorio. No incluyen las transcripciones. Cada una cita su origen en `references/fuentes.md`. Este proyecto no está afiliado a los autores de esos materiales ni cuenta con su respaldo, y sus cifras no están verificadas. Si eres autor de alguna fuente y quieres corregir o retirar algo, abre un issue.
 
 Los complementos conservan la licencia de sus autores en sus repositorios.
